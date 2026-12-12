@@ -1,0 +1,610 @@
+{
+  "schema_version": "online-round/1",
+  "page_version": "online-1",
+  "round": "test",
+  "presentation": "window",
+  "instruction": {
+    "version": "draft-4",
+    "text": "# Instrukcja oceniania\n\nWersja `draft-4` (po pilotażu z osobami testującymi formularz). Przeczytanie zajmie ok. 3 minuty.\n\nBadanie sprawdza, jaki nastrój i jaką energię buduje tekst. Liczy się pierwsze wrażenie, nie analiza.\n\n## Co robisz\n\nPrzy każdym fragmencie zobaczysz kilka szarych akapitów (kontekst) i jeden wyróżniony akapit. Najpierw przeczytaj kontekst, żeby wiedzieć, co się dzieje. **Oceniasz tylko wyróżniony akapit:** jaki nastrój buduje w nim autor przez słowa, obrazy i tempo.\n\nW wersji bez kontekstu widzisz sam akapit, bez wcześniejszego tekstu.\n\nDajesz dwie oceny, każdą od 1 do 9.\n\n**Nastrój (walencja): nieprzyjemny ↔ przyjemny**\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| bardzo ponury, przygnębiający lub groźny | raczej nieprzyjemny | ani przyjemny, ani nieprzyjemny | raczej przyjemny | bardzo radosny, ciepły |\n\n**Energia (pobudzenie): spokój ↔ intensywność.** Jak „żywy” jest ten akapit, niezależnie od tego, czy jest miły, czy nie?\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| zupełny spokój, statyczny opis | spokojna scena, zwykła rozmowa | coś się dzieje, lekkie napięcie lub ożywienie | żywa akcja, silne emocje, wyraźne napięcie | gwałtowna akcja, szok, panika lub euforia |\n\nEnergia nie mówi, czy jest dobrze, czy źle. Wesoła zabawa i ucieczka przed pożarem mają wysoką energię; ciepłe zasypianie i ponura cisza mają niską.\n\n**Spokojne sceny.** Statyczny opis bez napięcia (krajobraz, wnętrze, wspomnienie) to 1–2. Zwykła rozmowa lub codzienna czynność bez napięcia to 3. Od 4 wzwyż dopiero wtedy, gdy w akapicie pojawia się napięcie, ożywienie lub silniejsze emocje.\n\n## Pięć zasad\n\n1. **Oceniasz tekst, nie siebie.** Nie „co ja czuję” ani „szkoda mi ich”, tylko jak autor przedstawia sytuację.\n2. **Tylko wyróżniony akapit.** Kontekst służy do zrozumienia. Nie przenoś na ocenę nastroju poprzednich akapitów ani tego, co wiesz o dalszych losach bohaterów.\n3. **Postać to nie nastrój akapitu.** Bohater może się cieszyć w scenie, którą autor opisuje jako groźną albo smutną. Oceniasz nastrój całego akapitu (to, jak autor przedstawia scenę), a nie uczucia bohatera.\n4. **Opis też ma nastrój.** „Nic się nie dzieje” nie oznacza automatycznie 5 i 1. Ponury opis biedy ma nieprzyjemny nastrój, a dramatyczny bezruch (ktoś osłupiał z szoku) ma wysoką energię.\n5. **5 to ocena, nie „nie wiem”.** Gdy się wahasz, wybierz najlepszą według siebie ocenę. Przy nastroju 5 zaznacz, czy jest neutralny (brak wyraźnego tonu), czy mieszany (np. smutek i nadzieja naraz).\n\n## Przykłady (wymyślone)\n\n| Akapit | Nastrój | Energia |\n|---|---|---|\n| „Babcia drzemała przy ciepłym piecu, a kot mruczał jej na kolanach.” | przyjemny (ok. 7) | niska (ok. 2) |\n| „Siedzieli przy zimnym piecu w milczeniu, każdy myślał o długach.” | nieprzyjemny (ok. 3) | niska (ok. 2) |\n| „Wbiegli na salę i porwali się do tańca, a muzyka grała coraz szybciej.” | przyjemny (ok. 8) | wysoka (ok. 8) |\n| „Drzwi trzasnęły i ktoś krzyknął: pali się!” | nieprzyjemny (ok. 2) | bardzo wysoka (ok. 9) |\n| „Na stole leżały trzy zeszyty i ołówek.” | neutralny (5) | bardzo niska (ok. 1) |\n| „Zbierali datki dla głodnych; mówił o biedzie, ale z nadzieją w głosie.” | mieszany (5) | niska (ok. 3) |\n| „Marek śmiał się, nie widząc, jak dym wpełza pod drzwi.” | nieprzyjemny (ok. 3) | średnia (ok. 5); postać czuje coś innego niż nastrój akapitu → zaznacz pole o postaci |\n\nLiczby w nawiasach pokazują kierunek, a nie jedyną poprawną odpowiedź.\n\n## Pozostałe pola\n\n- **Czy postać czuje coś innego niż nastrój akapitu?** To pole jest opcjonalne. Zaznacz je tylko wtedy, gdy uczucia bohatera wyraźnie różnią się od tonu opisu (np. Marek się śmieje, a do pokoju wpełza dym). Jeśli tak nie jest, zostaw je puste.\n- **Znasz to dzieło?** Odpowiadasz raz na książkę.\n- **Nie potrafię ocenić:** tylko gdy naprawdę się nie da (np. akapit jest niezrozumiały). Wpisz krótko dlaczego.\n- **Komentarz:** opcjonalny, np. gdy widzisz ironię.\n\n## Jak pracować\n\nOceniaj sam(a), bez rozmów o ocenach i bez pomocy AI. Nie ma dobrych ani złych odpowiedzi i nie ma limitu czasu, ale nie zastanawiaj się zbyt długo: zwykle wystarcza ok. minuty. Po kliknięciu „Zatwierdź” formularz sam przejdzie do następnego akapitu. Jeśli się pomylisz, wróć przyciskiem „Popraw poprzedni”; poprawka zapisze się osobno. W wersji online odpowiedzi zapisują się same; w wersji w pliku na koniec kliknij „Eksportuj” i wyślij plik organizatorowi.\n"
+  },
+  "instruction_sha256": "9f3a020b9911cc40ade3dde1ac1c8956abe9f5df13154448ec784a945829c300",
+  "items": [
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B03:p03050",
+      "book_id": "B03",
+      "work_group_id": "B03",
+      "author": "Tadeusz Dołęga-Mostowicz",
+      "title": "Prokurator Alicja Horn",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "11",
+      "paragraph_index": 3050,
+      "target_text": "Rewidowano lokal systematycznie, zaglądano do każdego kąta, ostukiwano ściany i podłogi, badano zawartość worków z kawą i z cukrem.",
+      "context": [
+        {
+          "paragraph_index": 3047,
+          "text": "— Ależ wierzę w zupełności."
+        },
+        {
+          "paragraph_index": 3048,
+          "text": "— Zatem zechce pan mi towarzyszyć."
+        },
+        {
+          "paragraph_index": 3049,
+          "text": "W ciągu pięciu minut wszystkie drzwi zostały obstawione. Wśród publiczności zapanowało niezadowolenie. Służba szeroko otwierała oczy i była wystraszona."
+        }
+      ],
+      "context_chars": 213,
+      "control_context": null,
+      "text_sha256": "9c328cbb575038d50b75570a05df2a3ab9b5a159ecb5a80414b1307d6e3ee585",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dolega-mostowicz-prokurator-alicja-horn/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B03:p05265",
+      "book_id": "B03",
+      "work_group_id": "B03",
+      "author": "Tadeusz Dołęga-Mostowicz",
+      "title": "Prokurator Alicja Horn",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "18",
+      "paragraph_index": 5265,
+      "target_text": "Powoli, bardzo powoli wracała. W pokoju Alicji zgasiła światło, weszła do siebie i zamknęła się, sama nie wiedząc dlaczego, na klucz. W jej skroniach głośno kołatał puls, kolana drżały.",
+      "context": [
+        {
+          "paragraph_index": 5262,
+          "text": "— Głupia jestem — uśmiechnęła się do siebie i usiadła na łóżku."
+        },
+        {
+          "paragraph_index": 5263,
+          "text": "Chciała poczekać na Alicję i ją też ubawić swoim niepokojem. Lecz mijały minuty, minął kwadrans, a Alicja nie wracała. Co to mogło znaczyć?"
+        },
+        {
+          "paragraph_index": 5264,
+          "text": "Julka na palcach poszła aż na koniec korytarza: łazienka i toaleta również były puste."
+        }
+      ],
+      "context_chars": 288,
+      "control_context": null,
+      "text_sha256": "2263570a8c6e85c1051dd4f805c50b8c7c72a7d65193d799cc11c6302bad882a",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dolega-mostowicz-prokurator-alicja-horn/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B06:p01813",
+      "book_id": "B06",
+      "work_group_id": "B06",
+      "author": "Zofia Nałkowska",
+      "title": "Granica",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "26",
+      "paragraph_index": 1813,
+      "target_text": "Obudziła się i znów pomyślała, że coś z nią jest. Następny sen był piękny. Płynęła morzem. A co za dziwny był okręt bez ludzi, bez pokładu i komina. Nie było nad nim nieba. Tylko przez wielkie jakby wrota było widać morze i czuło się huk i prędkość. A wrota były całe ze skały i cały okręt był z kamienia. I tak hucząc, szedł morzem bez jednego człowieka, tylko z nią.",
+      "context": [
+        {
+          "paragraph_index": 1812,
+          "text": "Ta noc była niedobra dla Justyny, pełna snów i przebudzeń, wilgotna i lepka od potu. „Co to jest ze mną?” — myślała i znowu zapadała w sen. Trzeba było gdzieś wyjść, dostać się do jakichś ludzi, na jakieś mieszkanie. Nieprzyjemna droga czarnym korytarzem ze schyloną głową, z czymś duszącym na szyi. Była to droga do Jasi, taka sama, a przecież gorsza i straszniejsza niż naprawdę. Szła przez ten korytarz, szła i szła, natrafiła na drzwi drewniane, z gołych desek, namacała zamek na wierzchu z żelazną klamką, klucz sterczący z zamku. Przekręciła klucz, bo to było z tej strony zamknięte, otworzyła drzwi. Nikogo tam w środku nie było, nikt się nie odezwał. Weszła w ciemność, namacała łóżko. Nie było na nim pościeli, tylko deski. Na deskach, na samym drewnie leżała Karolina Bogutowa — taka jak była po śmierci, już ubrana, gruba, w czarnej sukni, z krzyżykiem w rękach. Było tak, że leży tu już dawno, że zapomnieli ją pochować. I to też było gorsze niż sama prawda, że matka umarła."
+        }
+      ],
+      "context_chars": 987,
+      "control_context": null,
+      "text_sha256": "e77dc03b17ed9bb07c4b39ca6cf63e1c27eb6a7bf80022fa758cec0dd925b372",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nalkowska-granica/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B07:p00266",
+      "book_id": "B07",
+      "work_group_id": "B07",
+      "author": "Gabriela Zapolska",
+      "title": "Kobieta bez skazy",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "11",
+      "paragraph_index": 266,
+      "target_text": "— To nic… to nic… to przejdzie. Niech pan nie zważa… Tylko widzi pan — ta myśl, że pan zaraz chce mnie wprowadzić w towarzystwo żony swojej — kobiety, która… bezwiednie… zrobiła mi… tyle złego…",
+      "context": [
+        {
+          "paragraph_index": 263,
+          "text": "— Błagam panią, niech się pani uspokoi."
+        },
+        {
+          "paragraph_index": 264,
+          "text": "(Jestem tak rozbawiona, że zapomniałam zupełnie, że powinnam być wzruszona w wysokim stopniu, biedactwo jednak widzi moje wzburzenie przez falę własnego zaniepokojenia)."
+        },
+        {
+          "paragraph_index": 265,
+          "text": "Wzruszam się tedy."
+        }
+      ],
+      "context_chars": 226,
+      "control_context": null,
+      "text_sha256": "4e6a14a70bbde3e8e0e9c0ec70dd67d8ae7d4c45256d31adc5e4330a0807173b",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/zapolska-kobieta-bez-skazy/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B07:p03226",
+      "book_id": "B07",
+      "work_group_id": "B07",
+      "author": "Gabriela Zapolska",
+      "title": "Kobieta bez skazy",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "38",
+      "paragraph_index": 3226,
+      "target_text": "Zawiść, zazdrość, żądza, tęsknota, uczucie krwawe i dyszące ostatkiem sił — wszystko, na co się zdobyć jest w stanie kobieta, zapatrzona w jeden punkt, zakłębiło się już w niej, gdy szarpnięta, jakby za włosy w tył ulicy, zawróciła znów i szła przed oknami mieszkania mężczyzny.",
+      "context": [
+        {
+          "paragraph_index": 3224,
+          "text": "Szła po drugiej stronie ulicy i gdy przeciągnęła ponuro przed kamienicą, zamieszkaną przez Halskiego, stanęła. Równo, spokojnie oświetlone okna jego mieszkania dawały hasło równo urządzonego wewnętrznego życia. — Nie było tam miejsca na poszarpane namiętności. — Człowiek, który poza temi złotemi storami istniał, nie miał gwałtu niezaspokojonych pragnień i potrafił zastąpić coś jednego drugiem. Pozatem szedł znów dalej niewzruszony prawdopodobnie i gotów na przyjęcie innych wrażeń. Imponujące są tego rodzaju natury, unormowane i wobec szalejących od pragnień i natężeń innych istot Cezarowe zajmujący stanowiska. — Zwłaszcza, gdy spalone, dzikie przemykają obok nich żądze, gdy wicher szarpie światłami, tłukąc je o równe szyby ich wnętrza."
+        },
+        {
+          "paragraph_index": 3225,
+          "text": "Światło takie szarpane pędzi właśnie wraz z Reną pod oknami Halskiego."
+        }
+      ],
+      "context_chars": 815,
+      "control_context": null,
+      "text_sha256": "d7ee8a65b4ca6259b3851a375be86dbe1d823ee5a11ba45754b4c2ef7402e032",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/zapolska-kobieta-bez-skazy/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B08:p00067",
+      "book_id": "B08",
+      "work_group_id": "B08",
+      "author": "Eliza Orzeszkowa",
+      "title": "Dziurdziowie",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "2",
+      "paragraph_index": 67,
+      "target_text": "Rozalkę słowa te jakby zimną wodą oblały, umilkła i, cofnąwszy się nieco od Piotra, śpiesznym i nierównym krokiem, zwykłym istotom gwałtownym i niespokojnym, na czele innych niewiast postępowała. Zresztą, w miarę trwania pochodu, gromada malała. Na dziedzińcach chat, które mijano, porykiwały krowy, tylko co z pastwiska przygnane, drżącym, jękliwym głosem odzywały się owce, niewyprzężone pługi i brony stały tak, jak je właściciele ich, pośpiechem i ciekawością snadź pobudzani, opuścili. Tu i owdzie, ktoś pozostały w chacie rozniecił ognisko, a wijące się za małemi oknami złote jego blaski, na wieczerzę zapraszając, głód przypominały. Mężczyzni tedy i kobiety, odłączali się od gromady i za opłotkami dziedzińców, albo we wnętrzach domowstw znikali. Przedtém jednak, zbijając się na krótką chwilę w małe gromadki, zamieniali się urywanemi, a całą myśl ich mającemi streścić wyrażeniami.",
+      "context": [
+        {
+          "paragraph_index": 65,
+          "text": "Stary, nizki chudy chłop, ktorego zwano Jakóbem Szyszką, wystąpił z gromady, zbliżył się do kobiety, którą wątpliwość co do gatunku narąbanego drzewa w rodzaj wściekłości wprawiała i z powagą przemówił:"
+        },
+        {
+          "paragraph_index": 66,
+          "text": "— Nie *duryś*, Rozalka! Jaż tam był i widział, że drzewo jest osinowe… Toż i u mnie nieszczęście… i ja chcę téj wiedźmie przeklętéj w oczy zajrzéć… czy ja by zgodził się, żeby drzewo insze było jak osinowe?…"
+        }
+      ],
+      "context_chars": 409,
+      "control_context": null,
+      "text_sha256": "9e130cbc63c5908206bcf87e8e4f08ac17996f276a2729e2a76f34f809f82fdb",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dziurdziowie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B08:p00699",
+      "book_id": "B08",
+      "work_group_id": "B08",
+      "author": "Eliza Orzeszkowa",
+      "title": "Dziurdziowie",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "6",
+      "paragraph_index": 699,
+      "target_text": "— Poczekaj, Pietrusia, poczekaj troszeczkę — zaszeptał — jeszcze minutkę porozmawiamy… co tobie szkodzi? jeszcze jednę minutkę! Ja dla ciebie byłby inny, jak dla *téj*… jabym z tobą łaskawy zrobił się i cicheńki, jak ten pies co pana swego poznał… tyby mnie dzieci inaczéj hodowała jak *ta*… tyby mnie w chacie śmiała się i śpiewała jak ta makolągwa w gnieździe… a jaby tobie ręce i nogi przez całe życie całował, jabym, z tobą pracując, ręce sobie od pracy pokrwawił… Oj Pietrusia ty moja, mileńka ty moja… nie uciekaj choć teraz ode mnie… niech ja choć minutkę pocieszę się tobą…",
+      "context": [
+        {
+          "paragraph_index": 696,
+          "text": "— Phi! jaki zły i niegodny człowiek ludzkiéj śmierci żąda! — ze zmarszczoném czołem i rozgniewanemi oczyma splunęła kobieta, a podnosząc z ziemi resztę skręconéj bielizny, którą do czółna wrzuciła, dodała:"
+        },
+        {
+          "paragraph_index": 697,
+          "text": "— Był u mnie rozum, kiedy ja za ciebie iść nie chciałam… dobrego-bym męża miała…"
+        },
+        {
+          "paragraph_index": 698,
+          "text": "Widząc, że blizką jest wejścia do czółna i odpłynięcia, zerwał się z siedzenia i tuż przy niéj stanął."
+        }
+      ],
+      "context_chars": 387,
+      "control_context": null,
+      "text_sha256": "9a1fc6d3ddde24b11b734e32106d8ce963276ae98f7a93bae9e5789674b0cee5",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dziurdziowie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B09:p02887",
+      "book_id": "B09",
+      "work_group_id": "B09",
+      "author": "Maria Rodziewiczówna",
+      "title": "Dewajtis",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "10",
+      "paragraph_index": 2887,
+      "target_text": "Na to on się gorzko uśmiechnął, a zwracając do zgromadzenia w pokoju, spytał zmienionym głosem, na dnie którego poczynały huczeć akcenty namiętności, dławionej do czasu żelazną wolą:",
+      "context": [
+        {
+          "paragraph_index": 2885,
+          "text": "Spomiędzy purpurowych kwiatów spotkało jego wzrok zgnębiony dwoje źrenic ciemnych, płomiennych rozdrażnieniem, a tak serdecznie przejętych grozą tej chwili, i równie cicho, ale z naciskiem wyszeptał głos:"
+        },
+        {
+          "paragraph_index": 2886,
+          "text": "— Czy panu nie żal swej duszy, sumienia, pracy, że pan na nie plwać pozwala i milczy? Ja słucham od kilku minut zaledwie, a drżę cała oburzeniem! Pan chyba nie z kamienia, ale z drzewa, z próchna!"
+        }
+      ],
+      "context_chars": 400,
+      "control_context": null,
+      "text_sha256": "5f5b2cab566a39e8f489359b274b028765398b175f1a791d59663d678e361aba",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/rodziewiczowna-dewajtis/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B10:p00260",
+      "book_id": "B10",
+      "work_group_id": "B10",
+      "author": "Henryk Sienkiewicz",
+      "title": "Bez dogmatu",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "20",
+      "paragraph_index": 260,
+      "target_text": "Jednakże w tej pani Śniatyńskiej siedzi jakiś dyabełek! Przyszła niby pytać męża o pozwolenie, a gdy ów, zastrzegłszy sobie, żeby się odpowiednio ubrała, pozwolił, ona zwróciła się ku mnie i z prawdziwie kocią miną spytała:",
+      "context": [
+        {
+          "paragraph_index": 258,
+          "text": "— A tak! tak! Pakuj laury w pokrowiec, ruszaj z nimi do kochanego stworzenia i powiedz mu: „*To, przez co ludzie karki kręcą, to, co mają za szczęście, cenią na równi z bogactwem, to ja mam, tom zdobył, a teraz stawiaj mi zaraz na tem łapy!*” Jeśli to zrobisz, wówczas będziesz kochany całe życie — rozumiesz. Chciałeś wiedzieć, co jest sława warta — więc masz!"
+        },
+        {
+          "paragraph_index": 259,
+          "text": "Dalszą rozprawę przerwało Śniatyńskiemu wejście żony i Anielki. Wybierały się do cieplarni."
+        }
+      ],
+      "context_chars": 452,
+      "control_context": null,
+      "text_sha256": "acc2147cbce9dc1525d854bdc1b72f4eac32a86900aab9e64ef8b34d4bf9f267",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bez-dogmatu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B10:p01687",
+      "book_id": "B10",
+      "work_group_id": "B10",
+      "author": "Henryk Sienkiewicz",
+      "title": "Bez dogmatu",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "161",
+      "paragraph_index": 1687,
+      "target_text": "Czytając list ciotki, miałem jedno wrażenie, że dla mnie niema tam miejsca między niemi, niema zwłaszcza przy Anielce. Jej wkrótce będzie przykre nawet moje wspomnienie.",
+      "context": [
+        {
+          "paragraph_index": 1686,
+          "text": "„Celina ma się dobrze, Anielka nieźle. Słyszałam, że już wiesz o nowinie. Przed odjazdem z Wiednia wezwały jeszcze raz specyalistę, który powiedział, że stan Anielki nie ulega najmniejszej wątpliwości. Celina szczęśliwa ogromnie, a ja takżem rada. Może to skłoni Kromickiego do porzucenia tych spekulacyj na końcu świata i do zamieszkania w kraju. Anielka będzie niezawodnie szczęśliwa, mając cel w życiu. Po powrocie wygląda jakby zmęczona i jakby przybita, może być jednak, że to skutek drogi. Śniatyńskim dziecko chorowało silnie na krup, ale już jest zdrowe.”"
+        }
+      ],
+      "context_chars": 563,
+      "control_context": null,
+      "text_sha256": "f6d1b351da07c45054b7a6d853572405bb7f1a5300fc276373149cc7216e8647",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bez-dogmatu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B12:p02127",
+      "book_id": "B12",
+      "work_group_id": "B12",
+      "author": "Urke Nachalnik",
+      "title": "W matni",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "10",
+      "paragraph_index": 2127,
+      "target_text": "Szczupakowi nie brakło odwagi i energii w obliczu niebezpieczeństwa. Rzeczywiście tak było, że zimna stal broni parzyła jego palce. Buntował się przeciw samemu sobie, że może z takim spokojem przebywać w towarzystwie przestępców i być przedmiotem ich kpin oraz złośliwych uwag: On, komisarz policji, na zew którego stanęłyby liczne zastępy policji do boju, igraszką w ręku bandy, którą postanowił za wszelką cenę wytropić.",
+      "context": [
+        {
+          "paragraph_index": 2124,
+          "text": "Szczupak zatopił swój wzrok w twarzy rozmówcy, jakby chciał ją dobrze utrwalić w swojej pamięci i odrzekł:"
+        },
+        {
+          "paragraph_index": 2125,
+          "text": "— Byłbym już dawno zrobił użytek z rewolweru, tylko, że już zdążyłem wystrzelić wszystkie kule. Dziwię się właśnie, że pozwoliliście na to, abym zachował rewolwer…"
+        },
+        {
+          "paragraph_index": 2126,
+          "text": "— To był z naszej strony wielki błąd — wtrącił się Milczek do rozmowy. — Gdybyśmy nie popełniali błędów, nigdy byśmy nie wpadali w wasze ręce. Jesteśmy tylko ludźmi, a zatem i omylnymi."
+        }
+      ],
+      "context_chars": 454,
+      "control_context": null,
+      "text_sha256": "70b7bdc4647aa0393c482e4ab9d50c04a8835ab0571aabad29154f7dc5174ca1",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nachalnik-w-matni/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B13:p03795",
+      "book_id": "B13",
+      "work_group_id": "B13",
+      "author": "Helena Mniszkówna",
+      "title": "Trędowata, tom I",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "30",
+      "paragraph_index": 3795,
+      "target_text": "Wera upadła na otomanę obok lampy, ręce podłożyła pod głowę i zaczęła się cicho śmiać. Ciężka materia sukni spłynęła na dywan, odsłaniając wytwornie przybrane stopy, złożone z wdziękiem. Pierś margrabiny falowała gorączkowo, po ciele jej przelatywały płomienie. Gibkim ruchem odwróciła do ordynata głowę i biust i świecąc zębami, śmiała się ciągle. Oczy jej ciskały kolące ognie.",
+      "context": [
+        {
+          "paragraph_index": 3792,
+          "text": "Wera żywo podbiegła, ale zatrzymała się, spuściła głowę i rwąc chustkę, patrzała mu w oczy spod zsuniętych brwi. Jej postać gięła się kokieteryjnie, rozchylone usta drżały."
+        },
+        {
+          "paragraph_index": 3793,
+          "text": "Ordynat badał ją wzrokiem. Nareszcie rzekł, strzepując popiół cygara:"
+        },
+        {
+          "paragraph_index": 3794,
+          "text": "— Widzę, że oduczyłaś się tupać nóżką. A wiesz, że do tej pozy to było odpowiednie. Teraz zanadto wyglądasz po pensjonarsku."
+        }
+      ],
+      "context_chars": 365,
+      "control_context": null,
+      "text_sha256": "bf6d71373d865007149c0ca708364ace0f0f666f13e8a1cb9b277ee770490305",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/mniszkowna-tredowata-tom-i/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B13:p04243",
+      "book_id": "B13",
+      "work_group_id": "B13",
+      "author": "Helena Mniszkówna",
+      "title": "Trędowata, tom I",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "34",
+      "paragraph_index": 4243,
+      "target_text": "Naganka ruszyła daleko, myśliwi nic słyszeć nie mogli. Bór milczał, jakby się gotując do mającej nastąpić kanonady. Waldemar wsparł się plecami o sosnę, nie bardzo uważając na ciemne głębie przed sobą. Oczy jego nie miały ironicznego wyrazu, sarkazm, częsty gość w nich, schował się głęboko, wysyłając na swe miejsce trochę tęskną zadumę. Pełne, nieco zmysłowe usta przeciągnęły się w linię stanowczą, jakby do walki, przez tęsknotę oczu przelatywał chwilami groźny błysk. Wówczas brwi tworzyły złowrogi łuk. O czymś rozmyślał, coś postanawiał, może nawet marzył… Lecz na fali marzeń musiały być jakieś porohy nieprzyjazne. One wywoływały groźne cienie w jego oczach i na twarzy.",
+      "context": [
+        {
+          "paragraph_index": 4241,
+          "text": "Dziś bór miał wiele rozmaitości. Po ustawieniu się myśliwych zagrzmiała donośnie trąba na wyruszenie naganki, po czym zapadła głucha cisza. Cała linia strzelców jakby zamarła, tylko gęste korony sosen huczały w górze jednostajną melodią kołysanki leśnej, tylko liście, szeleszcząc, spadały na ziemię, a czasem zakwilił ptak wśród gałęzi. Linię obstawiono gęsto; prawie za każdym myśliwym stał strzelec."
+        },
+        {
+          "paragraph_index": 4242,
+          "text": "Waldemar miał miejsce pod ogromną sosną. Trzymał strzelbę w pogotowiu, druga stała oparta o drzewo. Nie lubił mieć za plecami służącego; jego strzelec, olbrzymi Jur, stał w pewnej odległości, mając polecenie przynosić zabitą zwierzynę po skończonym zakładzie."
+        }
+      ],
+      "context_chars": 661,
+      "control_context": null,
+      "text_sha256": "036ad8222e4116fec969bf40266ff11375bee42cfad6da76bd4a02b4d77fbed3",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/mniszkowna-tredowata-tom-i/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B15:p00816",
+      "book_id": "B15",
+      "work_group_id": "B15",
+      "author": "Joseph Conrad",
+      "title": "Tajny agent",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "8",
+      "paragraph_index": 816,
+      "target_text": "Nie pomyślała o tym! Bohaterska staruszka przełknęła coś na kształt bilardowej kuli, figlarnej i kłopotliwej, która usiłowała wyskoczyć z jej gardła. Winnie nic nie mówiła przez chwilę, nadąsana, wpatrzona przed siebie, i wygarnęła w końcu niezwykłym u niej tonem:",
+      "context": [
+        {
+          "paragraph_index": 813,
+          "text": "— I pamiętaj, kochanie, co niedziela muszę się widzieć z naszym biednym chłopcem. Chyba zgodzi się spędzać ten dzień ze starą matką…"
+        },
+        {
+          "paragraph_index": 814,
+          "text": "Winnie krzyknęła obojętnym głosem:"
+        },
+        {
+          "paragraph_index": 815,
+          "text": "— Czy się zgodzi! Ja myślę! Jak on biedaczek bez matki wytrzyma? Szkoda, że mama o tym nie pomyślała."
+        }
+      ],
+      "context_chars": 267,
+      "control_context": null,
+      "text_sha256": "4cd8add87efc1ae38641a245d5498858d319536da1aed34d63f7d9d6f5869f52",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/conrad-tajny-agent/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B15:p00924",
+      "book_id": "B15",
+      "work_group_id": "B15",
+      "author": "Joseph Conrad",
+      "title": "Tajny agent",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "9",
+      "paragraph_index": 924,
+      "target_text": "Pan Verloc nie powiedział ani „Cholera!”, ani „Do diabła z tym Steviem!”. Pani Verloc zaś, niewtajemniczona w myśli męża, nie mogła ocenić szlachetności jego opanowania.",
+      "context": [
+        {
+          "paragraph_index": 922,
+          "text": "Pan Verloc poruszył z lekka rękami, jakby mu narzucano coś niemożliwego. Lecz zwabiony do saloniku, nie odmówił ustawionego przed sobą śniadania. Jadł z kapeluszem zsuniętym na tył głowy, jakby siedział w publicznym lokalu, a poły grubego płaszcza zwisały trójkątnie po obu stronach krzesła. Oddalona o całą długość stołu pokrytego brunatną ceratą, Winnie, jego żona, ciągnęła zwyczajem żon swoją opowieść, z pewnością równie zręcznie przystosowaną do okoliczności jego powrotu, jak opowieść Penelopy do powrotu wędrownego Odysa. Lecz pani Verloc nie była zajęta tkaniem podczas nieobecności małżonka; dopilnowała natomiast, aby wszystkie pokoje na piętrze zostały porządnie sprzątnięte, sprzedała trochę towaru i kilka razy widziała się z Michaelisem. Powiedział jej ostatnim razem, że wyjeżdża na dłuższy pobyt do pewnej willi na wsi, gdzieś na linii Londyn–Chatham–Dover. Karl Yundt także raz przyszedł, prowadzony pod rękę przez tę swoją starą, złą gospodynię. Yundt jest „obrzydliwym starym dziadem”. O wizycie Ossipona, którego przyjęła chłodno zza szańca lady, z kamienną twarzą i wzrokiem jakby nieobecnym, nie powiedziała nic, a jej wspomnienie o krzepkim anarchiście zaznaczyło się krótką przerwą w opowiadaniu i prawie niedostrzegalnym rumieńcem. Przy pierwszej sposobności wprowadziła Steviego w tok domowych wydarzeń i powiedziała, że chłopiec bardzo był przygnębiony."
+        },
+        {
+          "paragraph_index": 923,
+          "text": "— A wszystko to dlatego, że matka nas opuściła."
+        }
+      ],
+      "context_chars": 1428,
+      "control_context": null,
+      "text_sha256": "9dfff2435df0c29de9e51c7a8c7e277c13220d01c45a3b2d15fbd7ab399713ff",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/conrad-tajny-agent/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B16:p00898",
+      "book_id": "B16",
+      "work_group_id": "B16",
+      "author": "Franz Kafka",
+      "title": "Proces",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "7",
+      "paragraph_index": 898,
+      "target_text": "— Tak, próżni z nich panowie — rzekł malarz. — Ale dostali od przełożonych zgodę na takie wizerunki. Każdemu z nich dokładnie się narzuca, jak powinien wyglądać ich portret. Lecz niestety na podstawie właśnie tego obrazu nie sposób wydać osądu na temat szczegółów stroju i samego fotelu, pastele nie nadają się do oddawania takich detali.",
+      "context": [
+        {
+          "paragraph_index": 895,
+          "text": "— Jak to? — spytał K., umyślnie udając, że niezupełnie rozumie malarza. — Przecież to sędzia na swoim fotelu."
+        },
+        {
+          "paragraph_index": 896,
+          "text": "— Tak, ale nie jest to sędzia wysokiej rangi, a ten nigdy nie siedział na takim tronie."
+        },
+        {
+          "paragraph_index": 897,
+          "text": "— A mimo to kazał się sportretować w tak uroczystej pozie? Siedzi tu niczym prezes sądu we własnej osobie."
+        }
+      ],
+      "context_chars": 302,
+      "control_context": null,
+      "text_sha256": "84f52e62317894cbe963ecf8d83450c8dd9a83f98b5630aa4efaccab209acbc8",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/kafka-proces/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B17:p00566",
+      "book_id": "B17",
+      "work_group_id": "B17",
+      "author": "Charlotte Brontë",
+      "title": "Dziwne losy Jane Eyre",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "8",
+      "paragraph_index": 566,
+      "target_text": "Oparłszy głowę o ramię Helen, objęłam ją wpół, a ona przygarnęła mnie do siebie i tak odpoczywałyśmy w milczeniu. Niedługo siedziałyśmy w ten sposób, gdy wszedł do pokoju jeszcze ktoś inny. Wiatr rozgarnął ciężkie chmury i odsłonił księżyc, światło jego padło jasno na nas obie i na zbliżającą się postać, w której od razu rozpoznałyśmy pannę Temple.",
+      "context": [
+        {
+          "paragraph_index": 564,
+          "text": "— Cicho, daj spokój, Jane! Ty zanadto myślisz o miłości istot ludzkich, zanadto jesteś porywcza, gwałtowna. Wszechmocna Ręka, która stworzyła twoje ciało i tchnęła w nie życie, dała ci inne skarby, wyższe od twojej słabej istoty i stworzeń równie słabych jak ty. Oprócz tej ziemi i oprócz rasy ludzkiej istnieje świat niewidzialny i królestwo duchów. Ten świat nas otacza, gdyż jest wszędzie, a duchy patrzą na nas, gdyż mają zlecone czuwanie nad nami. I gdybyśmy umierali w męce i wstydzie, sponiewierani pogardą, zduszeni nienawiścią, aniołowie widzieliby nasze męki, rozpoznaliby naszą niewinność. Tak, jak ja wiem, że ty jesteś niewinna tego zarzutu, jaki pan Brocklehurst lekkomyślnie i patetycznie powtórzył za panią Reed, z drugiej ręki. Wiem, gdyż rozpoznaję prawą naturę w gorących twoich oczach i na czystym czole. Jane, Pan Bóg tylko czeka na oswobodzenie duszy z ciała, ażeby ją uwieńczyć pełną nagrodą. Dlaczegóż więc mielibyśmy upadać pod ciężarem cierpienia, kiedy życie tak rychło minie, a śmierć jest tak pewnym przejściem do szczęścia i do chwały?"
+        },
+        {
+          "paragraph_index": 565,
+          "text": "Milczałam. Helen uspokoiła mnie. W tym spokoju, jaki bił od niej, była przymieszka niewypowiedzianego smutku. Odnosiłam jakieś wrażenie żalu; podczas gdy ona mówiła, ale nie umiałam zdać sobie sprawy, skąd ono płynie. Gdy jednakże zauważyłam, że przestawszy mówić, oddycha szybko i raz i drugi sucho kaszle, zapomniałam natychmiast o własnych zmartwieniach. Ogarnął mnie nieokreślony niepokój o nią."
+        }
+      ],
+      "context_chars": 1464,
+      "control_context": null,
+      "text_sha256": "dbcbf3b0894865007c4c20ee3fa032078684f4d7513a869e7844e220bcbc5b2b",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bronte-dziwne-losy-jane-eyre/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B17:p03976",
+      "book_id": "B17",
+      "work_group_id": "B17",
+      "author": "Charlotte Brontë",
+      "title": "Dziwne losy Jane Eyre",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "37",
+      "paragraph_index": 3976,
+      "target_text": "— Czas już, żeby się ktoś zabrał do przywrócenia panu bardziej ludzkiego wyglądu — rzekłam, rozdzielając jego gęste i dawno niestrzyżone kędziory. — Widzę bowiem, że pan się przemienia w lwa czy coś w tym rodzaju. I coś z Nabuchodonozora, pasącego się na łące, ma pan w sobie, to pewne. Pańskie włosy przypominają mi orle skrzydła, a czy pańskie paznokcie urosły czy nie urosły jak ptasie szpony, tego jeszcze nie zauważyłam.",
+      "context": [
+        {
+          "paragraph_index": 3973,
+          "text": "— Nie dbam o zamążpójście."
+        },
+        {
+          "paragraph_index": 3974,
+          "text": "— Powinnaś dbać, Jane. Gdybym był tym, czym przedtem byłem, postarałbym się, abyś o to dbała… Ale… Taki ślepy pień!"
+        },
+        {
+          "paragraph_index": 3975,
+          "text": "Znowu zapadł w posępną zadumę. Ja, przeciwnie, poweselałam i nabrałam świeżej otuchy. Jego słowa pozwoliły mi zrozumieć, w czym leżała trudność. A że to dla mnie nie było trudnością, więc i poprzednie moje zakłopotanie minęło. Uderzyłam w żywszą nutę w rozmowie."
+        }
+      ],
+      "context_chars": 403,
+      "control_context": null,
+      "text_sha256": "6b020df3e1330362755d51de0d818d46a4d53fa88b75c560d1c1eb2ed5501dfd",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bronte-dziwne-losy-jane-eyre/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B18:p00528",
+      "book_id": "B18",
+      "work_group_id": "B18",
+      "author": "Jules Verne",
+      "title": "20 000 mil podmorskiej żeglugi",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "9",
+      "paragraph_index": 528,
+      "target_text": "Ned Land, dręczony wymaganiami swego olbrzymiego żołądka, zapalał się coraz więcej i obawiał się, aby pomimo danego mi słowa nie wybuchnął przy zetknięciu się z ludźmi załogi.",
+      "context": [
+        {
+          "paragraph_index": 525,
+          "text": "Rozmowa umilkła, a każdy z nas rozważał położenie. Przyznam się, że co do mnie, pomimo zapewnień oszczepnika, nie łudziłem się bynajmniej i nie spodziewałem się tych szans przyjaznych, jakie się jego myśli nastręczały. Statek podmorski tak wybornie kierowany wymagał widocznie znacznej liczby ludzi do swej obsługi, a więc na wypadek walki mielibyśmy do czynienia z licznymi przeciwnikami. Zresztą trzeba było najpierw, abyśmy odzyskali wolność, a myśmy byli zamknięci i nie widziałem sposobu wyjścia z celi hermetycznej. Jeśli dziwny dowódca tego statku chciał zachować tajemnicę, co zdawało się prawdopodobnym, to nie pozwoli nam działać swobodnie na pokładzie swojego okrętu. Jeśli zaś gwałtem nas się pozbędzie, to gdzież nas wyrzuci, kiedy i na jaki kawałek ziemi? Wszystko można było przypuszczać i chyba tylko jeden oszczepnik mógł mieć nadzieję odzyskania wolności."
+        },
+        {
+          "paragraph_index": 526,
+          "text": "Widziałem, że Neda Landa myśl pracuje."
+        },
+        {
+          "paragraph_index": 527,
+          "text": "Zaczynał powoli kląć, a ruchy jego coraz groźniejsze były. Wstawał, chodził jak zwierz dziki w klatce, bił o ścianę pięściami i nogami, a czas płynął swoją drogą, głód coraz silniej uczuwać się dawał, sługa zaś okrętowy nie przybywał. Jeśli nie miano nic złego nam zrobić, to postępowanie takie z nami było bardzo niewłaściwe."
+        }
+      ],
+      "context_chars": 1237,
+      "control_context": null,
+      "text_sha256": "e71fb4bf249d114f9b11c2935ac5b8bfe735268af389ae522b6f7274214f1ab8",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/20-000-mil-podmorskiej-zeglugi/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B18:p02719",
+      "book_id": "B18",
+      "work_group_id": "B18",
+      "author": "Jules Verne",
+      "title": "20 000 mil podmorskiej żeglugi",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "38",
+      "paragraph_index": 2719,
+      "target_text": "— Masz pan słuszność, panie Aronnax — odpowiedział — jeżeli jutro nie zmierzę wysokości słońca, nie będę mógł tego dokonać przed upływem sześciu miesięcy. Lecz jeśli zabłyśnie nam w południe, to właśnie dlatego, że losy żeglugi sprowadziły mnie na 21 marca na te morza, tym więc łatwiej mi przyjdzie oznaczyć nasze położenie.",
+      "context": [
+        {
+          "paragraph_index": 2717,
+          "text": "W istocie mieliśmy właśnie 20 marca. Nazajutrz, 21 marca, przypadało porównanie dnia z nocą; nie licząc refrakcji, słońce zniknęłoby pod widnokręgiem na sześć miesięcy, a z jego zajściem rozpoczęłaby się długa noc biegunowa. W czasie równonocy jesiennej ukazało się ono w północnej stronie widnokręgu i wznosiło coraz wyżej po wydłużonych liniach spiralnych do 21 grudnia. Od owej chwili zaczęło coraz bardziej się zniżać, a nazajutrz miało przesłać tym stronom ostatnie promienie."
+        },
+        {
+          "paragraph_index": 2718,
+          "text": "Zakomunikowałem te spostrzeżenia i obawy kapitanowi Nemo."
+        }
+      ],
+      "context_chars": 538,
+      "control_context": null,
+      "text_sha256": "8a2e2f6d0e447567fe4e4d19b286e360b2c3b19879a24bfc82e6cbd78a81012a",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/20-000-mil-podmorskiej-zeglugi/",
+      "rights": "Domena publiczna"
+    }
+  ],
+  "endpoint": "https://script.google.com/macros/s/AKfycbzWvbD4nZ_Mz3VDvDmkpCab16jH10zjue59K2fjTYvR3OjsEEB-w-J8YeTWVSLKtoKWQg/exec",
+  "token": "CwZwDWDbxkLfaQ-lgK3W9zpqL0kiEXC2",
+  "demo": false,
+  "package_id": "paczka_test_08",
+  "items_sha256": "192e459abf3f6ee2e1746c034bfe526031d17559900e370a5a838326df14cc82"
+}

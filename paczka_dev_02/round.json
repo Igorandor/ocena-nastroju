@@ -1,0 +1,582 @@
+{
+  "schema_version": "online-round/1",
+  "page_version": "online-1",
+  "round": "dev",
+  "presentation": "window",
+  "instruction": {
+    "version": "draft-4",
+    "text": "# Instrukcja oceniania\n\nWersja `draft-4` (po pilotażu z osobami testującymi formularz). Przeczytanie zajmie ok. 3 minuty.\n\nBadanie sprawdza, jaki nastrój i jaką energię buduje tekst. Liczy się pierwsze wrażenie, nie analiza.\n\n## Co robisz\n\nPrzy każdym fragmencie zobaczysz kilka szarych akapitów (kontekst) i jeden wyróżniony akapit. Najpierw przeczytaj kontekst, żeby wiedzieć, co się dzieje. **Oceniasz tylko wyróżniony akapit:** jaki nastrój buduje w nim autor przez słowa, obrazy i tempo.\n\nW wersji bez kontekstu widzisz sam akapit, bez wcześniejszego tekstu.\n\nDajesz dwie oceny, każdą od 1 do 9.\n\n**Nastrój (walencja): nieprzyjemny ↔ przyjemny**\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| bardzo ponury, przygnębiający lub groźny | raczej nieprzyjemny | ani przyjemny, ani nieprzyjemny | raczej przyjemny | bardzo radosny, ciepły |\n\n**Energia (pobudzenie): spokój ↔ intensywność.** Jak „żywy” jest ten akapit, niezależnie od tego, czy jest miły, czy nie?\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| zupełny spokój, statyczny opis | spokojna scena, zwykła rozmowa | coś się dzieje, lekkie napięcie lub ożywienie | żywa akcja, silne emocje, wyraźne napięcie | gwałtowna akcja, szok, panika lub euforia |\n\nEnergia nie mówi, czy jest dobrze, czy źle. Wesoła zabawa i ucieczka przed pożarem mają wysoką energię; ciepłe zasypianie i ponura cisza mają niską.\n\n**Spokojne sceny.** Statyczny opis bez napięcia (krajobraz, wnętrze, wspomnienie) to 1–2. Zwykła rozmowa lub codzienna czynność bez napięcia to 3. Od 4 wzwyż dopiero wtedy, gdy w akapicie pojawia się napięcie, ożywienie lub silniejsze emocje.\n\n## Pięć zasad\n\n1. **Oceniasz tekst, nie siebie.** Nie „co ja czuję” ani „szkoda mi ich”, tylko jak autor przedstawia sytuację.\n2. **Tylko wyróżniony akapit.** Kontekst służy do zrozumienia. Nie przenoś na ocenę nastroju poprzednich akapitów ani tego, co wiesz o dalszych losach bohaterów.\n3. **Postać to nie nastrój akapitu.** Bohater może się cieszyć w scenie, którą autor opisuje jako groźną albo smutną. Oceniasz nastrój całego akapitu (to, jak autor przedstawia scenę), a nie uczucia bohatera.\n4. **Opis też ma nastrój.** „Nic się nie dzieje” nie oznacza automatycznie 5 i 1. Ponury opis biedy ma nieprzyjemny nastrój, a dramatyczny bezruch (ktoś osłupiał z szoku) ma wysoką energię.\n5. **5 to ocena, nie „nie wiem”.** Gdy się wahasz, wybierz najlepszą według siebie ocenę. Przy nastroju 5 zaznacz, czy jest neutralny (brak wyraźnego tonu), czy mieszany (np. smutek i nadzieja naraz).\n\n## Przykłady (wymyślone)\n\n| Akapit | Nastrój | Energia |\n|---|---|---|\n| „Babcia drzemała przy ciepłym piecu, a kot mruczał jej na kolanach.” | przyjemny (ok. 7) | niska (ok. 2) |\n| „Siedzieli przy zimnym piecu w milczeniu, każdy myślał o długach.” | nieprzyjemny (ok. 3) | niska (ok. 2) |\n| „Wbiegli na salę i porwali się do tańca, a muzyka grała coraz szybciej.” | przyjemny (ok. 8) | wysoka (ok. 8) |\n| „Drzwi trzasnęły i ktoś krzyknął: pali się!” | nieprzyjemny (ok. 2) | bardzo wysoka (ok. 9) |\n| „Na stole leżały trzy zeszyty i ołówek.” | neutralny (5) | bardzo niska (ok. 1) |\n| „Zbierali datki dla głodnych; mówił o biedzie, ale z nadzieją w głosie.” | mieszany (5) | niska (ok. 3) |\n| „Marek śmiał się, nie widząc, jak dym wpełza pod drzwi.” | nieprzyjemny (ok. 3) | średnia (ok. 5); postać czuje coś innego niż nastrój akapitu → zaznacz pole o postaci |\n\nLiczby w nawiasach pokazują kierunek, a nie jedyną poprawną odpowiedź.\n\n## Pozostałe pola\n\n- **Czy postać czuje coś innego niż nastrój akapitu?** To pole jest opcjonalne. Zaznacz je tylko wtedy, gdy uczucia bohatera wyraźnie różnią się od tonu opisu (np. Marek się śmieje, a do pokoju wpełza dym). Jeśli tak nie jest, zostaw je puste.\n- **Znasz to dzieło?** Odpowiadasz raz na książkę.\n- **Nie potrafię ocenić:** tylko gdy naprawdę się nie da (np. akapit jest niezrozumiały). Wpisz krótko dlaczego.\n- **Komentarz:** opcjonalny, np. gdy widzisz ironię.\n\n## Jak pracować\n\nOceniaj sam(a), bez rozmów o ocenach i bez pomocy AI. Nie ma dobrych ani złych odpowiedzi i nie ma limitu czasu, ale nie zastanawiaj się zbyt długo: zwykle wystarcza ok. minuty. Po kliknięciu „Zatwierdź” formularz sam przejdzie do następnego akapitu. Jeśli się pomylisz, wróć przyciskiem „Popraw poprzedni”; poprawka zapisze się osobno. W wersji online odpowiedzi zapisują się same; w wersji w pliku na koniec kliknij „Eksportuj” i wyślij plik organizatorowi.\n"
+  },
+  "instruction_sha256": "9f3a020b9911cc40ade3dde1ac1c8956abe9f5df13154448ec784a945829c300",
+  "items": [
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B04:p00009",
+      "book_id": "B04",
+      "work_group_id": "B04",
+      "author": "Stefan Grabiński",
+      "title": "Klasztor i morze",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "1",
+      "paragraph_index": 9,
+      "target_text": "Z rękoma opartymi o brzusiec tarasowego parapetu, z pochyloną ku otchłani morskiej twarzą usiłowała siostra Agnes przeniknąć spojrzeniem mroczniejącą przepaść. Lecz nic już nie widziała. Kontury raf i spiętrzonych przy brzegu skał zlały się w jednolitą, czarną caliznę obwieszoną fantastycznie białymi frędzlami pian i wodnych warów; słychać było tylko łoskot przyboju i szum kotłującego pomiędzy złomami bloków wrzątku…",
+      "context": [
+        {
+          "paragraph_index": 7,
+          "text": "Stała nad brzegiem przepaści, na samym cyplu tarasu wybiegającym pomiędzy rozdąsane wełny i mocną stopą wparłszy się w epokę, błogosławiła odmętom. Przeogromna słodycz i spokój rozlane na twarzy Dziewicy-Matki zdawały się spływać falą ukojenia wzdłuż fałdów błękitnego Jej płaszcza i udzielać ziemi i morzu. W otoczu jarzących się dookoła Jej postaci lamp, widna z dala na białym tle kamiennego tarasu panowała statua Bogarodzicy, patronki klasztoru panien anuncjatek. Madonna Maritima…"
+        },
+        {
+          "paragraph_index": 8,
+          "text": "Mrok gęstniał. Złocista kula słońca zapadła już od chwili pod horyzont i na rozchyle wodne zarzuciła polipie macki noc. Na wschód od klasztornej rozkali w odległości pół wiorsty niby pierwsze akordy morskiego nokturnu rozbłysły wieczorne sygnały latarni: Tomasz Wzorek, niestrudzony strażnik nadbrzeżnej czatowni, czuwał…"
+        }
+      ],
+      "context_chars": 807,
+      "control_context": null,
+      "text_sha256": "05215152f3a862a93b99d55d4391973a0c200113a849ecdc977f540bcb163dff",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/grabinski-klasztor-i-morze/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B04:p00066",
+      "book_id": "B04",
+      "work_group_id": "B04",
+      "author": "Stefan Grabiński",
+      "title": "Klasztor i morze",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "2",
+      "paragraph_index": 66,
+      "target_text": "— Jak widzę — przerwała jej z uśmiechem wikaria — pielęgnujesz twe ziółka, siostro, nie tylko przez wzgląd na ich symbolikę liturgiczną; przy doborze kwiatów kierujesz się też celami praktycznymi.",
+      "context": [
+        {
+          "paragraph_index": 65,
+          "text": "— To czarnokwit, zioło poświęcone św. Stefanowi. A ten kwiat obok o barwach miedzianych, gorzki w posmaku i aromatyczny, to wrotycz, przyjaciel skał i kamieni, środek niezawodny na kurcze nerwowe. Sąsiadujące z nim różowe i białe zawilce są, podobnie jak lilie, symbolem dziewictwa; tulipany, dzwonki i słoneczniki przypominają kształtami i barwą monstrancję, rosnąca opodal cierpiętnica, passiflora, naśladuje narzędzia Męki Pańskiej. Ów skromnie kryjący się w cieniu towarzyszy kwiatuszek to baldrian, czyli koziołek lekarski, poświęcony św. Jerzemu; odwar z niego wypity leczy choroby nerwowe."
+        }
+      ],
+      "context_chars": 596,
+      "control_context": null,
+      "text_sha256": "62a0bb90c68d2814a7aa796eb23e91feea76658a50d7222928083f14bcbd753e",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/grabinski-klasztor-i-morze/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B04:p00340",
+      "book_id": "B04",
+      "work_group_id": "B04",
+      "author": "Stefan Grabiński",
+      "title": "Klasztor i morze",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "4",
+      "paragraph_index": 340,
+      "target_text": "Przed siostrą Agnieszką roztworzyły się nagle tajemne związki i znaki, stanęło jak żywe zjawisko w alei „starego klasztoru”.",
+      "context": [
+        {
+          "paragraph_index": 337,
+          "text": "In profunda redibo, cum claustrum peccata expiaverit."
+        },
+        {
+          "paragraph_index": 338,
+          "text": "— Czyje grzechy?"
+        },
+        {
+          "paragraph_index": 339,
+          "text": "Oczywiście jego; okropny mnich spodziewał się końca swej kaźni, gdy klasztor odpokutuje za jego ciężkie przewinienia."
+        }
+      ],
+      "context_chars": 186,
+      "control_context": null,
+      "text_sha256": "7a487386ac90bdbbab7a04e1d0b0741ca48dc8bdef641d8e8118384e6e7cf544",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/grabinski-klasztor-i-morze/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B04:p00358",
+      "book_id": "B04",
+      "work_group_id": "B04",
+      "author": "Stefan Grabiński",
+      "title": "Klasztor i morze",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "4",
+      "paragraph_index": 358,
+      "target_text": "Dziś czuła się chora bardziej wyczerpana niż zwykle; tworzący się pod piersiami obrzęk wywołał gorączkę i ogólne osłabienie. Upadek sił był tak znaczny, że nie zdołała nawet podźwignąć się do pozycji siedzącej w fotelu i musiała poprzestać na przysłuchiwaniu się nieszporom z łóżka. Urządzenie jej celi, sąsiadującej bezpośrednio z kaplicą, umożliwiało Beacie przynajmniej częściowy udział w nabożeństwach i oficjach klasztornych. Ilekroć z powodu pogorszenia się stanu zdrowia musiała pozostać u siebie, spuszczano w dół ruchome przepierzenie w ścianie naprzeciw jej łóżka i przez powstały w ten sposób wykrój okienny udostępniano jej widok Wielkiego Ołtarza.",
+      "context": [
+        {
+          "paragraph_index": 355,
+          "text": "Przychodziły czasem na nią chwile ekstatycznego upojenia i żaru tak wielkiego, że odrzucając przykrycie i szarpiąc na sobie bieliznę, wołała półprzytomna z rozkoszy:"
+        },
+        {
+          "paragraph_index": 356,
+          "text": "— O Chryste, ulituj się nad sługą Twoją! Płonę cała w Twym słodkim uścisku, goreję jak żagiew! O Panie mój, o mój najświętszy Oblubieńcze!"
+        },
+        {
+          "paragraph_index": 357,
+          "text": "Gdy po paroksyzmie zmieniano jej opatrunki i bieliznę, niejednokrotnie stwierdzały ze zdumieniem siostry, że koszula Beaty w okolicy serca, jakby przepalona, nosiła wyraźne, ciemno-brunatne ślady zetknięcia z ognistym żywiołem…"
+        }
+      ],
+      "context_chars": 530,
+      "control_context": null,
+      "text_sha256": "8ac1634cb391ef8735290b385134000eeebe77d676bd1938ea119fd63bbd527f",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/grabinski-klasztor-i-morze/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B04:p00747",
+      "book_id": "B04",
+      "work_group_id": "B04",
+      "author": "Stefan Grabiński",
+      "title": "Klasztor i morze",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "8",
+      "paragraph_index": 747,
+      "target_text": "Zmężniała zieleń charszczu po dunach, rozzłocił się jerk-sarnowiec, zawoniały mlecznobiałe, laskonogie tawuły. Po wydmach i osypiskach przeginały się w pieszczotach wiatru strądowe stróżki — sosny, godowały w świeżych przyodziewach jesiony i jarzębiny, porastał w liście buk. Wiosenka dościgała na kaszubskim brzegu, wiosenka — latu nena…",
+      "context": [
+        {
+          "paragraph_index": 745,
+          "text": "Po wiosennych sztormach i nawałnicach nastał czas głady. Morze zrobiło się ciemnoszafirowe i ciche jak dzewus na piersi miłośnika a wiodro czyste jak kryształ na turkusowym tle nieba. Przy brzegach zaczęły brodzić kulingi, pływać kaczki morskie i dzikie kiełpie-łabędzie."
+        },
+        {
+          "paragraph_index": 746,
+          "text": "W głębi kraju, po jarach i wądołach jęły rozglądać się przezorne jaźwce, przekradać się między krzewami janowca i drzonów mądre i sprytne lisy."
+        }
+      ],
+      "context_chars": 414,
+      "control_context": null,
+      "text_sha256": "36b6dac38cc2cd7d450ddc8a43d647520a7f291604abe6b9a2ed258b55d16e4e",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/grabinski-klasztor-i-morze/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B05:p00569",
+      "book_id": "B05",
+      "work_group_id": "B05",
+      "author": "Jerzy Żuławski",
+      "title": "Na srebrnym globie",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "0",
+      "paragraph_index": 569,
+      "target_text": "Marta słucha wszystkiego cierpliwie ze swym zwykłym smutnym uśmiechem. Co ona musi cierpieć! — Wszak niepodobna, aby nie widziała, że on umiera.",
+      "context": [
+        {
+          "paragraph_index": 568,
+          "text": "Woodbell dopytuje się ciągle, czy jeszcze daleko. Chciałby jak najprędzej być na biegunie, a tymczasem od *Sinus Aestuum* jeszcześmy nie zrobili ani połowy drogi! Strach mnie przejmuje, gdy o tym pomyślę! On, zdaje się, zapomniał o odległości. Mówi z utęsknieniem o kraju biegunowym, powietrzu i wodzie, jakby o rzeczach, które znajdziemy już jutro — a tymczasem rzecz to więcej niż pewna, że jutro księżycowe, choć takie odległe, nie przyniesie nam jeszcze nic z tego. Tomasz, w miarę jak sił mu ubywa, coraz mocniej wierzy w swe wyzdrowienie. Robi plany na przyszłość i układa już sobie życie z Martą… Obawiam się tej jego wiary; na Ziemi mówią, że to zły znak u chorego."
+        }
+      ],
+      "context_chars": 673,
+      "control_context": null,
+      "text_sha256": "eb464b7251745828e8852c09c7aaf0ea195a5ddea1f1dbb277c06ae0d7719331",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/trylogia-ksiezycowa-na-srebrnym-globie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B05:p00756",
+      "book_id": "B05",
+      "work_group_id": "B05",
+      "author": "Jerzy Żuławski",
+      "title": "Na srebrnym globie",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "0",
+      "paragraph_index": 756,
+      "target_text": "Jeszcze jedna, najwyżej dwie księżycowe doby, a będziemy mogli wyjść z tego wozu i odetchnąć pełną piersią po raz pierwszy księżycowym powietrzem.",
+      "context": [
+        {
+          "paragraph_index": 755,
+          "text": "Słońce wschodziło powoli, wolniej jeszcze niż dni poprzednich, bo nie szło prosto w górę, lecz słaniało się po łuku pochylonym mocno ku południu i nisko nad widnokręgiem wiszącej Ziemi. Wyszedłszy całe, stanęło na niebie w wielkim kręgu jakby mgły białawej, przechodzącej w błękit, gubiący się w czarnym tle naokoło. W pobliżu słońca gwiazd już nie widać. Błyszczą jeszcze w dalszych stronach firmamentu, ale znikła już ich różnokolorowość i są coraz więcej podobne do tych migotliwych płomyków, którymi się tam na Ziemi nocny błękit nieba rozkwieca."
+        }
+      ],
+      "context_chars": 550,
+      "control_context": null,
+      "text_sha256": "d1184b3c968d2cb988fac4282dafa8fc68b85a4181048341fce421044edb2d52",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/trylogia-ksiezycowa-na-srebrnym-globie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B05:p00811",
+      "book_id": "B05",
+      "work_group_id": "B05",
+      "author": "Jerzy Żuławski",
+      "title": "Na srebrnym globie",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "1",
+      "paragraph_index": 811,
+      "target_text": "Właśnie byłem już zdrowszy i wychodziłem z naprędce skleconego namiotu na przechadzki po równinie, kiedyśmy zostali zagrożeni brakiem paliwa. Wiedliśmy na ten temat długie narady i robiliśmy różne próby, które zawsze spełzały na niczym. Piotr podał myśl, aby wynosić grubsze, połupane gałązki i wyciśnięty torf na góry, gdzie słońce świeciło, w tej nadziei, że tam może łatwiej wyschną niż w mrocznej dolinie. Atoli i tam ciepło słonecznych promieni było za słabe. Po kilkudziesięciu godzinach torf, poprzednio z wody wyciśnięty, nabierał znowu tyle wilgoci z powietrza, że cała praca okazywała się daremną.",
+      "context": [
+        {
+          "paragraph_index": 810,
+          "text": "Łąki tutejsze utworzone są z dziwnie soczystych roślin, podobnych do ziemskich mchów i tak samo jak one obdarzonych zdolnością wysysania wilgoci wprost z powietrza, tylko w daleko jeszcze wyższym stopniu. Gromadzą one w sobie tyle wody, że wyciskając naręcze tych porostów, otrzymywaliśmy po parę litrów tego tak cennego dla życia płynu. Napój zyskiwaliśmy zatem z łatwością, nieco gorzej było z pożywieniem. Znaleźliśmy parę gatunków soczystych roślin dających się jeść i wielką ilość ciekawych żyjątek, podobnych do dużych ślimaków bez skorupy, ale nie mieliśmy przy czym przyrządzić tej strawy. Nasze ze Ziemi zabrane zapasy paliwa wyczerpały się wkrótce, a w całej szerokiej okolicy nie mogliśmy znaleźć niczego, co by je mogło zastąpić. Nawet grubsze zdrzewiałe gałązki mchów były tak wilgocią nasiąkłe, że niepodobna z nich było rozniecić ognia, a o wysuszeniu ich w tym jak łaźnia parą przesyconym powietrzu nie mogło być mowy. Torf, któryśmy tam w wielkiej obfitości znaleźli, również wodą ociekał, gdy go się tylko w dłoni ścisnęło."
+        }
+      ],
+      "context_chars": 1041,
+      "control_context": null,
+      "text_sha256": "062ff1198cb5a11f71b6cc5f4d88c04dc052cebb67dfc4eb6d34da22366e16f9",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/trylogia-ksiezycowa-na-srebrnym-globie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B05:p01698",
+      "book_id": "B05",
+      "work_group_id": "B05",
+      "author": "Jerzy Żuławski",
+      "title": "Na srebrnym globie",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "9",
+      "paragraph_index": 1698,
+      "target_text": "Zresztą może jestem niesprawiedliwy dla tych karzełków. Oni są przede wszystkim biedni, tacy biedni, że gdy na nich patrzę, to moja duma ludzka aż się wije z bólu…",
+      "context": [
+        {
+          "paragraph_index": 1695,
+          "text": "I to już dzisiaj są dawne wspomnienia! Z rozczuleniem je przywołuję do pamięci, bo tak niewiele miałem dni na tym globie, które bym mógł z przyjemnością wspominać i bez bólu."
+        },
+        {
+          "paragraph_index": 1696,
+          "text": "Tylko — znowu ta straszna ironia życia! Miłość Toma do Lili i Róży — bo obiedwie kochał jednakowo — ta miłość, której sam widok kładł mi jakąś błogą pozłotę na serce, sprowadziła na ten świat owo skarlałe pokolenie, którym się teraz powoli zaludnia okolica *Ciepłych Stawów*."
+        },
+        {
+          "paragraph_index": 1697,
+          "text": "Ilekroć to mi na myśl przyjdzie, wstrząsam się, jak gdybym nagle w koszu róż znalazł obrzydliwe, kłębiące się robactwo."
+        }
+      ],
+      "context_chars": 568,
+      "control_context": null,
+      "text_sha256": "9d02f2238e574493f0595a83d596b43bc1bd0297e5d689ee344daf4c47877b0a",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/trylogia-ksiezycowa-na-srebrnym-globie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B05:p01897",
+      "book_id": "B05",
+      "work_group_id": "B05",
+      "author": "Jerzy Żuławski",
+      "title": "Na srebrnym globie",
+      "split": "dev",
+      "selection_stratum": "original_polish",
+      "structural_region": "11",
+      "paragraph_index": 1897,
+      "target_text": "Dobrze mi jest tutaj, w *Kraju Biegunowym*, tak dobrze, jak tylko może być człowiekowi, który stracił wszystko, nawet ziemię spod nóg, i zawieszony na srebrzystej, martwej gałce wśród błękitów, żyje tylko przeszłością i oddalą, i myślą o tym, co jest niepowrotne…",
+      "context": [
+        {
+          "paragraph_index": 1896,
+          "text": "Nawet grób Marty na *Wyspie Cmentarnej* nie pociąga mnie teraz. Wszak tutaj więcej mam z niej dokoła siebie niż tam… Tutaj ona do mnie należała, choć nie mówiliśmy o tym nigdy ze sobą; tu stała ona nad moim łożem, gdym chorował, tutaj chodziła ze mną po zielonych, puszystych łąkach albo wdzierała się na różowe szczyty gór — a tam… była żoną innego, tam patrzyłem jeno na ból jej i poniżenie, sam poniżony i zbolały."
+        }
+      ],
+      "context_chars": 417,
+      "control_context": null,
+      "text_sha256": "379ad979a4474dd05a02044da53ebbb38330505307c07a5ac5932c0fbcbd0549",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/trylogia-ksiezycowa-na-srebrnym-globie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B19:p00047",
+      "book_id": "B19",
+      "work_group_id": "B19",
+      "author": "Honoré de Balzac",
+      "title": "Ojciec Goriot",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "0",
+      "paragraph_index": 47,
+      "target_text": "Chciała mu dać odczuć, że nie wierzy w rzeczywistość tych związków rodzinnych; ale ojciec Goriot drgnął na te słowa, jak gdyby ostrze żelaza go ukłuło.",
+      "context": [
+        {
+          "paragraph_index": 45,
+          "text": "Fizyczny i moralny stan nieboraka usprawiedliwiał poniekąd te brednie. Na miejscu pięknej bielizny ukazała się wkrótce inna z perkalu grubego, co się płaci po czternaście soldów za łokieć. Z czasem poznikały brylanty, tabakierka złota, łańcuch i wszystkie drogie kamienie. Stary porzucił dawny strój bogaty, wyrzekł się surduta koloru bławatkowego, a wdział natomiast inny z prostego sukna brązowego, do tego nosił zimą i latem tę samą kamizelkę z koziej wełny i szare spodnie z grubego sukna angielskiego. Zeszczuplał niezmiernie, nogi mu ścieniały, twarz, jaśniejąca niegdyś pełnią szczęścia mieszczańskiego, osunęła się i pomarszczyła, czoło się sfałdowało, a szczęki zarysowały się wyraźnie. Zanim upłynął czwarty rok od przeprowadzki na ulicę Neuve-Sainte-Geneviève, poczciwy fabrykant makaronu niepodobny był do siebie. Ów mieszczanin sześćdziesięcioletni, pulchny i okrągły, o twarzy bezmyślnej i świeżej, który wyglądał najwięcej na lat czterdzieści i zachwycał przechodniów swą postawą pełną życia i uśmiechem młodzieńczym, dziś wydawał się siedemdziesięcioletnim starcem osłupiałym, drżącym i wybladłym. Żywe oczy niebieskie zblakły, przeszły w odcień prawie żółtoszary i zaschły, tylko spod czerwonej powieki krwawe łzy zdawały się sączyć. Na widok starca jednych przejmowała zgroza, inni odczuwali litość. Młodzi studenci medycyny nadaremnie drażnili go przez czas długi, wreszcie zauważywszy osunięcie się jego dolnej wargi i wymierzywszy kąt twarzy, zawyrokowali, że wpadł już w kretynizm. Pewnego wieczora, po skończonym obiedzie, pani Vauquer rzekła niby żartem:"
+        },
+        {
+          "paragraph_index": 46,
+          "text": "— No cóż, zdaje się, że te córki już pana nie odwiedzają?"
+        }
+      ],
+      "context_chars": 1635,
+      "control_context": null,
+      "text_sha256": "fe501febb5a0c831deb7dcb87387fbd25cfe67c1333993ceb797b0c1102794ad",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/ojciec-goriot/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B19:p00868",
+      "book_id": "B19",
+      "work_group_id": "B19",
+      "author": "Honoré de Balzac",
+      "title": "Ojciec Goriot",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "0",
+      "paragraph_index": 868,
+      "target_text": "— Ależ — mówił Poiret — to zgroza, której jego ekscelencja minister nie powinien by cierpieć. Pan masz szczęście widywać jego ekscelencję, wypadałoby więc panu, którego zasady są, o ile mogę wnosić, bardzo filantropijne, zwrócić uwagę ministra na niemoralne prowadzenie się tych ludzi, którzy dają bardzo zły przykład całemu społeczeństwu.",
+      "context": [
+        {
+          "paragraph_index": 865,
+          "text": "— Nie, panie, galernik miewa zwykle tylko nieprawe małżonki."
+        },
+        {
+          "paragraph_index": 866,
+          "text": "— Wszyscy więc oni żyją w związkach nieprawych?"
+        },
+        {
+          "paragraph_index": 867,
+          "text": "— Oczywiście."
+        }
+      ],
+      "context_chars": 120,
+      "control_context": null,
+      "text_sha256": "a4376d3d0c986c4ef3e5a7e65dbe8e088c501510b38f432c30450e2817998ae1",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/ojciec-goriot/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B19:p01131",
+      "book_id": "B19",
+      "work_group_id": "B19",
+      "author": "Honoré de Balzac",
+      "title": "Ojciec Goriot",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "0",
+      "paragraph_index": 1131,
+      "target_text": "— Czybyś pan nierad był, że ja żyję? — szepnął Vautrin pochylając się ku Rastignacowi, którego myśli zdawał się przenikać. — To by zakrawało na diable silnego człowieka.",
+      "context": [
+        {
+          "paragraph_index": 1128,
+          "text": "Walka Rastignaca trwała długo. Zwycięstwo miało pozostać po stronie cnót młodzieńczych, a jednak o wpół do piątej, kiedy zmrok poczynał zapadać, nieprzezwyciężona ciekawość popchnęła go do domu Vauquer, który poprzysiągł sobie opuścić na zawsze. Chciał się przekonać, czy Vautrin nie żyje. Bianchon wpadł był na myśl, żeby dać choremu na wymioty, po czym substancje wyrzucone kazał odnieść do szpitala, gdzie miano je poddać analizie chemicznej. Panna Michonneau odradzała tak usilnie, żeby tego nie czynić, że podejrzenia Bianchona jeszcze bardziej się wzmocniły. Vautrin wrócił nadzwyczaj prędko do stanu normalnego, co również kazało się domyślać jakiegoś spisku przeciw wesołemu trefnisiowi gospody. W chwili gdy Rastignac powrócił, Vautrin stał już przy piecu w sali jadalnej. Wszyscy stołownicy z wyjątkiem ojca Goriot zebrali się dziś wcześniej niż zwykle, zwabieni wieścią o pojedynku młodego Taillefera. Wszyscy ciekawi byli szczegółów wypadku oraz pragnęli dowiedzieć się, jaki wpływ pojedynek ten wywrze na los Wiktoryny. Przy wejściu oczy Eugeniusza spotkały wzrok Vautrina, który tak głęboko wniknął mu do serca i tak silnie poruszył w nim jakieś struny niedobre, że młodzieniec zadrżał mimowolnie."
+        },
+        {
+          "paragraph_index": 1129,
+          "text": "— No cóż, drogie dziecię — rzekł zbiegły galernik — zdaje się, że płaskonosa jejmość nie prędko sobie ze mną poradzi. Panie tu powiadają, żem zniósł bez szwanku takie uderzenie krwi, które by mogło byka zabić."
+        },
+        {
+          "paragraph_index": 1130,
+          "text": "— A! Mógłbyś pan powiedzieć bawoła — zawołała wdowa Vauquer."
+        }
+      ],
+      "context_chars": 1480,
+      "control_context": null,
+      "text_sha256": "7b1ae75c485725a57fb0bc63b094fa7de2aa3d530feefc9a6277741f50e36c06",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/ojciec-goriot/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B19:p01290",
+      "book_id": "B19",
+      "work_group_id": "B19",
+      "author": "Honoré de Balzac",
+      "title": "Ojciec Goriot",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "0",
+      "paragraph_index": 1290,
+      "target_text": "Była północ. Powóz pani de Nucingen czekał u bramy. Ojciec Goriot i student skierowali się ku domowi Vauquer, rozmawiając o Delfinie ze wzrastającym uniesieniem, które wywołało ciekawą walkę między tymi dwiema gwałtownymi namiętnościami. Eugeniusz nie mógł ukryć przed sobą, że miłość ojca, której nie splamił żaden wzgląd osobisty, zaćmiewała jego uczucie swoją wytrwałością i potęgą. W oczach ojca przedmiot miłości był zawsze piękny i nieskalany, a miłość sama potęgowała się przeszłością i przyszłością całą.",
+      "context": [
+        {
+          "paragraph_index": 1287,
+          "text": "— Kiedyż mieszkanie będzie gotowe? — zapytał Eugeniusz, rozglądając się po pokoju. — Jak widzę, dziś trzeba będzie się rozstać."
+        },
+        {
+          "paragraph_index": 1288,
+          "text": "— Tak, ale jutro będziesz pan u mnie na obiedzie — rzekła Delfina z minką figlarną. — Jutro mamy operę włoską."
+        },
+        {
+          "paragraph_index": 1289,
+          "text": "— To i ja pójdę na parter — powiedział ojciec Goriot."
+        }
+      ],
+      "context_chars": 290,
+      "control_context": null,
+      "text_sha256": "f45732395a85a8301b0a1d1716f76b2e716d78cffa697f633fedf72a281ac8d6",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/ojciec-goriot/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B19:p01680",
+      "book_id": "B19",
+      "work_group_id": "B19",
+      "author": "Honoré de Balzac",
+      "title": "Ojciec Goriot",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "0",
+      "paragraph_index": 1680,
+      "target_text": "— Masz, zastaw to prędko. Ja nie mogę zatrzymać się po drodze, bo każda chwila jest droga, a teraz czekam Krzysztofa. Nie mam ani szeląga; trzeba będzie zapłacić woźnicy, gdy odwiezie mnie z powrotem.",
+      "context": [
+        {
+          "paragraph_index": 1677,
+          "text": "— Ach, przyjacielu, słuchałem wciąż skarg i krzyków. Jest Bóg! O, tak! Jest Bóg i jest świat lepszy, który On dla nas przygotował, bo inaczej ziemia nasza byłaby nonsensem. Tonąłbym we łzach, gdyby to było mniej tragiczne, ale coś mi okropnie ściska serce i żołądek."
+        },
+        {
+          "paragraph_index": 1678,
+          "text": "— Słuchaj, trzeba będzie wiele rzeczy; skądże weźmiemy pieniędzy?"
+        },
+        {
+          "paragraph_index": 1679,
+          "text": "Rastignac wyciągnął zegarek."
+        }
+      ],
+      "context_chars": 359,
+      "control_context": null,
+      "text_sha256": "790a7477faa0def223da4672d56857b95fcffcbd1b38f81eddb6ef934fede693",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/ojciec-goriot/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B20:p00202",
+      "book_id": "B20",
+      "work_group_id": "B20",
+      "author": "Fiodor Dostojewski",
+      "title": "Wspomnienia z martwego domu",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "4",
+      "paragraph_index": 202,
+      "target_text": "W ten pierwszy dzień więziennego życia zrobiłem spostrzeżenie, o którego prawdziwości przekonałem się później, a mianowicie, że wszyscy niearesztanci, ktokolwiek oni są, zaczynając od tych, którzy mają bezpośrednią styczność z aresztantami, jak żołnierze konwojowi lub ze straży więziennej, a kończąc na tych, którzy z daleka tylko mają do czynienia z katorgą — że wszyscy oni mają przesadne wyobrażenie o aresztantach. Zda się, że nieustannie obawiają się, aby aresztant lada chwila nie rzucił się na nich z nożem. A co godniejsze uwagi, sami aresztanci czuli, że ich się boją, i to im widocznie dodawało animuszu. A tymczasem najlepszy dla nich bywa ten właśnie, który się ich nie boi. W ogóle też, nie zważając na przyrost animuszu, dla samych aresztantów jest przyjemniej, kiedy do nich mają zaufanie. Tą drogą można ich nawet zjednać dla siebie. Zdarzało się w czasie mojego więzienia, chociaż bardzo rzadko, że ktoś z naczelnych osób zachodził do ostrogu bez konwoju. Trzeba było widzieć, jak to uderzało aresztantów, i uderzało z dobrej strony. Taki odważny wizytator budził w nich zawsze szacunek i gdyby się rzeczywiście miało zdarzyć coś złego, to przy nim by się nie zdarzyło.",
+      "context": [
+        {
+          "paragraph_index": 201,
+          "text": "Ze zwierzchności więziennej zostawał w kazarmie tylko inwalida, o którym już wspominałem. W każdej kazarmie był też starszy aresztant, wybrany na tę godność przez samego plac-majora, naturalnie za dobre prowadzenie się. Bardzo często zdarzało się, że i starszych chwytano na jakiejś bardziej nagannej swawoli, a wtedy bito ich, degradowano, a na ich miejsce naznaczano innych. W naszej kazarmie godność starszego piastował Akim Akimycz, który ku mojemu zdumieniu pokrzykiwał niekiedy na aresztantów. Ci odpowiadali mu zazwyczaj szyderstwami. Inwalida był rozumniejszy od niego, do niczego się nie mieszał, a jeżeli kiedy zdarzało się, że poruszył językiem, to tylko dla przyzwoitości, dla zachowania pozorów. Milcząc, siedział na swoim tapczanie i obciągał but na kopycie. Aresztanci prawie wcale nie zwracali na niego uwagi."
+        }
+      ],
+      "context_chars": 825,
+      "control_context": null,
+      "text_sha256": "7a2c8a5203613c39786ef8140d1e6a2b3f7d594abede6c13e61dd2ba771235b2",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dostojewski-wspomnienia-z-martwego-domu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B20:p00346",
+      "book_id": "B20",
+      "work_group_id": "B20",
+      "author": "Fiodor Dostojewski",
+      "title": "Wspomnienia z martwego domu",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "6",
+      "paragraph_index": 346,
+      "target_text": "Zabrali się na koniec, ale niechętnie, leniwie, niezręcznie. Aż przykro było patrzeć na tę sporą gromadę tęgich robotników, którzy, zdawało się, nie mieli nawet wyobrażenia, jak się wziąć do rzeczy. Zaledwie zaczęli wyjmować pierwsze, najmniejsze bierwiono, kiedy okazało się, że ono się łamie, „samo się łamie”, jak oświadczono, usprawiedliwiając się dozorcy; a zatem w taki sposób nie można rozrywać barki, trzeba było robić jakoś inaczej. Wszczęły się długie rozprawy wśród aresztantów, jak robić inaczej. Naturalnie, powoli doszło do obelg i groziło coś jeszcze gorszego… Dozorca znów zakrzyknął i zamachał pałeczką, ale belka znów się złamała. Okazało się w końcu, że jest za mało toporów i że potrzeba jeszcze przynieść jakieś narzędzie. Natychmiast wysłano pod konwojem dwu parobków do fortecy po narzędzie, wszyscy zaś inni w oczekiwaniu powrotu tamtych usiedli najspokojniej na barce i znów wyjęli swoje lulki i zakurzyli.",
+      "context": [
+        {
+          "paragraph_index": 343,
+          "text": "— A cóż ja sam poradzę?…"
+        },
+        {
+          "paragraph_index": 344,
+          "text": "— Zadajcież nam dzienną robotę, Iwanie Matwieiczu."
+        },
+        {
+          "paragraph_index": 345,
+          "text": "— Powiedziano, nie będzie żadnej roboty. Rozerwij barkę i idź do domu. Zaczynać!"
+        }
+      ],
+      "context_chars": 154,
+      "control_context": null,
+      "text_sha256": "c317c5fb0d7dbbb71d9fed9ea0035a5d690d91f720b11f59d5545cf727968458",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dostojewski-wspomnienia-z-martwego-domu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B20:p00458",
+      "book_id": "B20",
+      "work_group_id": "B20",
+      "author": "Fiodor Dostojewski",
+      "title": "Wspomnienia z martwego domu",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "9",
+      "paragraph_index": 458,
+      "target_text": "O godzinie siódmej przyszedł po mnie Pietrow i razem udaliśmy się na przedstawienie. Z naszej kazarmy poszli prawie wszyscy z wyjątkiem czernihowskiego starowierca i Polaków. Polacy dopiero na ostatnie przedstawienie, czwartego stycznia, zdecydowali się pójść do teatru, i to po wielu zapewnieniach, że tam i dobrze, i wesoło, i bezpiecznie. Wybredność Polaków bynajmniej nie rozdrażniała aresztantów i czwartego stycznia bardzo grzecznie ich przyjęto, a nawet ustąpiono lepszych miejsc. Co się tyczy Czerkiesów i Icka, to im nasz teatr sprawiał prawdziwą rozkosz. Icek za każdym razem dawał trzy kopiejki, a ostatniego razu położył aż dziesięć kopiejek na talerzu i uszczęśliwienie malowało się na jego twarzy. Aktorzy postanowili zbierać składkę od obecnych, kto co da, na rozchody teatralne, a także i na własne „pokrzepienie”. Pietrow zapewniał mnie, że choćby teatr był najbardziej nabity, to jednak mnie puszczą na jedno z pierwszych miejsc, dlatego naprzód, że jako bogatszy od innych zapewne dam więcej, a po wtóre, że się więcej od nich znam na rzeczy. Tak się też i stało. Ale opiszę naprzód salę i urządzenie teatru.",
+      "context": [
+        {
+          "paragraph_index": 456,
+          "text": "W dzień powszedni ostróg zamykano wcześnie, jak tylko noc nadeszła. W święta Bożego Narodzenia wyjątkowo nie zamykano aż do wieczornego capstrzyku. Ulgę tę robiono właściwie dla teatru. W ciągu świąt codziennie przed wieczorem posyłano do karaulnego oficera z najpokorniejszą prośbą, by „zezwolić na teatr i nie zamykać wcześnie ostrogu”, i z dodatkową uwagą, że i wczoraj było przedstawienie i ostróg długo pozostawał niezamknięty, a nieporządków nie było. Oficer karaulny tak rozumował: nieporządków w istocie wczoraj nie było, a skoro sami dają przyrzeczenie, że i dziś ich nie będzie, więc sami będą siebie pilnować, a takie bezpieczeństwo najlepsze. A jeśli się nie pozwoli na teatr, to kto ich wie, wszak lud katorżny, mogą umyślnie coś nabroić i nawarzyć karaulnym piwa. A nareszcie i to coś znaczy: na straży stać nudno, a tymczasem teatr, i to nie zwykły sołdacki, ale aresztancki, a aresztanci ludzie ciekawi: wesoło będzie popatrzeć. A patrzeć karaulnemu oficerowi zawsze wolno."
+        },
+        {
+          "paragraph_index": 457,
+          "text": "Przyjedzie dyżurny: „Gdzie karaulny oficer?” — „Poszedł do ostrogu obliczać aresztantów i zamykać kazarmy” — odpowiedź prosta i usprawiedliwienie naturalne. Tym sposobem oficerowie karaulni podczas świąt co wieczór zezwalali na teatr i nie zamykali kazarmów aż do wieczornego capstrzyku. Aresztanci z góry wiedzieli, że straż wojskowa nie będzie stawiała przeszkód i byli spokojni."
+        }
+      ],
+      "context_chars": 1370,
+      "control_context": null,
+      "text_sha256": "3971eb82e5183869b24ef3f5e6a1bfa09226f8d8437171fb8768b5989b42414f",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dostojewski-wspomnienia-z-martwego-domu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B20:p00634",
+      "book_id": "B20",
+      "work_group_id": "B20",
+      "author": "Fiodor Dostojewski",
+      "title": "Wspomnienia z martwego domu",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "12",
+      "paragraph_index": 634,
+      "target_text": "Odpowiedzi nie było słychać. Ale po chwili ujrzeliśmy, jak jeden aresztant wyszedł z szeregów i udał się do kordegardy. Znów po chwili ruszył za pierwszym drugi, potem trzeci.",
+      "context": [
+        {
+          "paragraph_index": 632,
+          "text": "Ten krzyk niezwłocznie nastąpił; począwszy od drugiego słowa major wrzasnął na całe gardło, tym razem nawet z jakimś piskiem: strasznie był rozwścieczony. Widzieliśmy z okien, jak biegał przed frontem, rzucał się, dopytywał. Jednak jego pytań, zarówno jak i odpowiedzi aresztantów, z powodu oddalenia nie mogliśmy słyszeć. Dosłyszeliśmy tylko, jak piskliwie krzyczał:"
+        },
+        {
+          "paragraph_index": 633,
+          "text": "— Buntownicy!… Przez strój!… Zaczynszczyki! Ty zaczynszczyk! Ty zaczynszczyk! — rzucał się do kogoś."
+        }
+      ],
+      "context_chars": 467,
+      "control_context": null,
+      "text_sha256": "3cd864b4ce6e4d469348cfba1053e55d30ce82e6da63252e828d7c8f49840b26",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dostojewski-wspomnienia-z-martwego-domu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B20:p00729",
+      "book_id": "B20",
+      "work_group_id": "B20",
+      "author": "Fiodor Dostojewski",
+      "title": "Wspomnienia z martwego domu",
+      "split": "dev",
+      "selection_stratum": "polish_translation",
+      "structural_region": "14",
+      "paragraph_index": 729,
+      "target_text": "Umilkł bęben, wszyscy ruszyli na roboty, a ja pozostałem w domu. Suszyłow tego dnia wstał bodaj czy nie wcześniej od wszystkich i dokładał wszelkich starań, ażeby mógł mi jeszcze zrobić herbatę. Biedny Suszyłow! Zapłakał, gdy mu ofiarowałem swoje znoszone aresztanckie rzeczy i trochę pieniędzy. „Mnie nie o to, nie o to chodzi! — mówił, z drżącymi od płaczu wargami. — Ale jak to ja was utracę, Aleksandrze Piotrowiczu? Przy kim się ja tu bez was zostanę!”.",
+      "context": [
+        {
+          "paragraph_index": 728,
+          "text": "Nazajutrz rano, jeszcze przed wyjściem aresztantów na roboty, jak tylko zaczynało świtać, obszedłem wszystkie kazarmy, żeby się pożegnać ze wszystkimi aresztantami. Wiele silnych, spracowanych rąk wyciągnęło się uprzejmie ku mojej dłoni. Niektórzy ściskali ją zupełnie po koleżeńsku, ale takich było niewielu. Inni już dobrze rozumieli, że ja za chwilę będę zupełnie odmiennym od nich człowiekiem. Wiedzieli, że mam w mieście znajomości, że natychmiast stąd udam się do panów i zasiądę z tymi panami jak równy. Rozumieli to i żegnali się ze mną wprawdzie uprzejmie i grzecznie, ale bynajmniej nie jak z towarzyszem, raczej jak z panem. Inni odwracali się ode mnie i surowym milczeniem odpowiadali na moje pożegnanie; niektórzy nawet spoglądali na mnie z nienawiścią."
+        }
+      ],
+      "context_chars": 766,
+      "control_context": null,
+      "text_sha256": "a990edb65543e1162a192505097a6d07f26a57e165bc0c3bf8b77fb150ceabe8",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dostojewski-wspomnienia-z-martwego-domu/",
+      "rights": "Domena publiczna"
+    }
+  ],
+  "endpoint": "https://script.google.com/macros/s/AKfycbzWvbD4nZ_Mz3VDvDmkpCab16jH10zjue59K2fjTYvR3OjsEEB-w-J8YeTWVSLKtoKWQg/exec",
+  "token": "CwZwDWDbxkLfaQ-lgK3W9zpqL0kiEXC2",
+  "demo": false,
+  "package_id": "paczka_dev_02",
+  "items_sha256": "0df1de3f5e84094e9c8b8d534396b47c9aa5b0ef010641766b47db5a5548ce30"
+}

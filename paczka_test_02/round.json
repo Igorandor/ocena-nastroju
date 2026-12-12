@@ -1,0 +1,602 @@
+{
+  "schema_version": "online-round/1",
+  "page_version": "online-1",
+  "round": "test",
+  "presentation": "window",
+  "instruction": {
+    "version": "draft-4",
+    "text": "# Instrukcja oceniania\n\nWersja `draft-4` (po pilotażu z osobami testującymi formularz). Przeczytanie zajmie ok. 3 minuty.\n\nBadanie sprawdza, jaki nastrój i jaką energię buduje tekst. Liczy się pierwsze wrażenie, nie analiza.\n\n## Co robisz\n\nPrzy każdym fragmencie zobaczysz kilka szarych akapitów (kontekst) i jeden wyróżniony akapit. Najpierw przeczytaj kontekst, żeby wiedzieć, co się dzieje. **Oceniasz tylko wyróżniony akapit:** jaki nastrój buduje w nim autor przez słowa, obrazy i tempo.\n\nW wersji bez kontekstu widzisz sam akapit, bez wcześniejszego tekstu.\n\nDajesz dwie oceny, każdą od 1 do 9.\n\n**Nastrój (walencja): nieprzyjemny ↔ przyjemny**\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| bardzo ponury, przygnębiający lub groźny | raczej nieprzyjemny | ani przyjemny, ani nieprzyjemny | raczej przyjemny | bardzo radosny, ciepły |\n\n**Energia (pobudzenie): spokój ↔ intensywność.** Jak „żywy” jest ten akapit, niezależnie od tego, czy jest miły, czy nie?\n\n| 1 | 3 | 5 | 7 | 9 |\n|---|---|---|---|---|\n| zupełny spokój, statyczny opis | spokojna scena, zwykła rozmowa | coś się dzieje, lekkie napięcie lub ożywienie | żywa akcja, silne emocje, wyraźne napięcie | gwałtowna akcja, szok, panika lub euforia |\n\nEnergia nie mówi, czy jest dobrze, czy źle. Wesoła zabawa i ucieczka przed pożarem mają wysoką energię; ciepłe zasypianie i ponura cisza mają niską.\n\n**Spokojne sceny.** Statyczny opis bez napięcia (krajobraz, wnętrze, wspomnienie) to 1–2. Zwykła rozmowa lub codzienna czynność bez napięcia to 3. Od 4 wzwyż dopiero wtedy, gdy w akapicie pojawia się napięcie, ożywienie lub silniejsze emocje.\n\n## Pięć zasad\n\n1. **Oceniasz tekst, nie siebie.** Nie „co ja czuję” ani „szkoda mi ich”, tylko jak autor przedstawia sytuację.\n2. **Tylko wyróżniony akapit.** Kontekst służy do zrozumienia. Nie przenoś na ocenę nastroju poprzednich akapitów ani tego, co wiesz o dalszych losach bohaterów.\n3. **Postać to nie nastrój akapitu.** Bohater może się cieszyć w scenie, którą autor opisuje jako groźną albo smutną. Oceniasz nastrój całego akapitu (to, jak autor przedstawia scenę), a nie uczucia bohatera.\n4. **Opis też ma nastrój.** „Nic się nie dzieje” nie oznacza automatycznie 5 i 1. Ponury opis biedy ma nieprzyjemny nastrój, a dramatyczny bezruch (ktoś osłupiał z szoku) ma wysoką energię.\n5. **5 to ocena, nie „nie wiem”.** Gdy się wahasz, wybierz najlepszą według siebie ocenę. Przy nastroju 5 zaznacz, czy jest neutralny (brak wyraźnego tonu), czy mieszany (np. smutek i nadzieja naraz).\n\n## Przykłady (wymyślone)\n\n| Akapit | Nastrój | Energia |\n|---|---|---|\n| „Babcia drzemała przy ciepłym piecu, a kot mruczał jej na kolanach.” | przyjemny (ok. 7) | niska (ok. 2) |\n| „Siedzieli przy zimnym piecu w milczeniu, każdy myślał o długach.” | nieprzyjemny (ok. 3) | niska (ok. 2) |\n| „Wbiegli na salę i porwali się do tańca, a muzyka grała coraz szybciej.” | przyjemny (ok. 8) | wysoka (ok. 8) |\n| „Drzwi trzasnęły i ktoś krzyknął: pali się!” | nieprzyjemny (ok. 2) | bardzo wysoka (ok. 9) |\n| „Na stole leżały trzy zeszyty i ołówek.” | neutralny (5) | bardzo niska (ok. 1) |\n| „Zbierali datki dla głodnych; mówił o biedzie, ale z nadzieją w głosie.” | mieszany (5) | niska (ok. 3) |\n| „Marek śmiał się, nie widząc, jak dym wpełza pod drzwi.” | nieprzyjemny (ok. 3) | średnia (ok. 5); postać czuje coś innego niż nastrój akapitu → zaznacz pole o postaci |\n\nLiczby w nawiasach pokazują kierunek, a nie jedyną poprawną odpowiedź.\n\n## Pozostałe pola\n\n- **Czy postać czuje coś innego niż nastrój akapitu?** To pole jest opcjonalne. Zaznacz je tylko wtedy, gdy uczucia bohatera wyraźnie różnią się od tonu opisu (np. Marek się śmieje, a do pokoju wpełza dym). Jeśli tak nie jest, zostaw je puste.\n- **Znasz to dzieło?** Odpowiadasz raz na książkę.\n- **Nie potrafię ocenić:** tylko gdy naprawdę się nie da (np. akapit jest niezrozumiały). Wpisz krótko dlaczego.\n- **Komentarz:** opcjonalny, np. gdy widzisz ironię.\n\n## Jak pracować\n\nOceniaj sam(a), bez rozmów o ocenach i bez pomocy AI. Nie ma dobrych ani złych odpowiedzi i nie ma limitu czasu, ale nie zastanawiaj się zbyt długo: zwykle wystarcza ok. minuty. Po kliknięciu „Zatwierdź” formularz sam przejdzie do następnego akapitu. Jeśli się pomylisz, wróć przyciskiem „Popraw poprzedni”; poprawka zapisze się osobno. W wersji online odpowiedzi zapisują się same; w wersji w pliku na koniec kliknij „Eksportuj” i wyślij plik organizatorowi.\n"
+  },
+  "instruction_sha256": "9f3a020b9911cc40ade3dde1ac1c8956abe9f5df13154448ec784a945829c300",
+  "items": [
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B03:p00936",
+      "book_id": "B03",
+      "work_group_id": "B03",
+      "author": "Tadeusz Dołęga-Mostowicz",
+      "title": "Prokurator Alicja Horn",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "5",
+      "paragraph_index": 936,
+      "target_text": "— Dobry wóz, ale kosztowny w eksploatacji — zaopiniował Drucki. — Mój znajomy, pewien brazylijski plantator kawy, który zmieniał wozy jak rękawiczki, był zdania, że Reenclar jest wręcz bezkonkurencyjny.",
+      "context": [
+        {
+          "paragraph_index": 933,
+          "text": "— Kupiłem okazyjnie, używany, ale jeszcze w bardzo dobrym stanie — powiedział Brunicki, sadowiąc się obok Bohdana. — Znasz tę markę?"
+        },
+        {
+          "paragraph_index": 934,
+          "text": "— Reenclar?"
+        },
+        {
+          "paragraph_index": 935,
+          "text": "— Tak, ośmiocylindrowy."
+        }
+      ],
+      "context_chars": 166,
+      "control_context": null,
+      "text_sha256": "8e15569a3d121ee21104a05993014d325b552a45bcb384bba2bd6850c1431b8e",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dolega-mostowicz-prokurator-alicja-horn/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B06:p00669",
+      "book_id": "B06",
+      "work_group_id": "B06",
+      "author": "Zofia Nałkowska",
+      "title": "Granica",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "13",
+      "paragraph_index": 669,
+      "target_text": "— Co to jest? — powiedziała. — Człowiek leży, nie może się ruszyć, nie może wstać. Sam nie może sobie wziąć szklanki ze stolika. Jak kłoda.",
+      "context": [
+        {
+          "paragraph_index": 666,
+          "text": "Elżbieta myła swoją ciotkę po kawałku, jak duży przedmiot. Pani Cecylia dała sobą powodować, przewracać się na boki, odkrywać i nakrywać — niechętna, nadąsana i bierna. Z przymkniętymi oczami znosiła wszystko i tylko nasłuchiwała ostrożnie, kiedy wewnątrz odezwie się ból. „Uważaj tutaj, uważaj” — niepokoiła się zawczasu. „Nic, nic, ja pamiętam” — mówiła prędko Elżbieta i łagodnie zmywała bolące kolano."
+        },
+        {
+          "paragraph_index": 667,
+          "text": "Kiedy sprawa doszła do rąk, pani Cecylia stroskanymi oczami patrzyła na swoje palce rozpływające się w wodzie, podwójnie zniekształcone. Gąbka głaskała ciepło i przyjemnie, ale ręcznik zaraz potem wydawał się szorstki. Wszystko ciągle na nowo gotowe było boleć."
+        },
+        {
+          "paragraph_index": 668,
+          "text": "Nagle los, który okazał się oto jej losem, uderzył panią Cecylię jak coś niespodziewanego."
+        }
+      ],
+      "context_chars": 756,
+      "control_context": null,
+      "text_sha256": "96ac15be7ec809376902345b430767189eb5a3edbd048eeb015158a0aaf4c482",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nalkowska-granica/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B06:p01646",
+      "book_id": "B06",
+      "work_group_id": "B06",
+      "author": "Zofia Nałkowska",
+      "title": "Granica",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "24",
+      "paragraph_index": 1646,
+      "target_text": "W dniu gdy odbywał się raut w ich domu, Zenon po południu był u Justyny. Wybrał się do niej niespodzianie na skutek całego szeregu dziwnych, uporczywych jej listów.",
+      "context": [
+        {
+          "paragraph_index": 1645,
+          "text": "Jednego Zenon zdawał się naprawdę w niej nie lubić. Gniewało go, gdy się przejmowała faktami zwykłych, codziennych niesprawiedliwości, banalnych niedoli i krzywd, którym zaradzić nie można. Nieprzeliczeni żebracy, zachodzący od kuchni, opuszczone kobiety ze swymi beznadziejnymi sprawami, sprzedawcy rzeczy nikomu niepotrzebnych — to były zjawiska nieuniknione i wiadome. Jej naiwne reakcje uważał za typowo „burżuazyjne”. Kiedy indziej, na odwrót, żartował z niej, że jest przyjaciółką rewolucjonistów, wymawiał jej Chąśbę i jego podejrzanych przyjaciół."
+        }
+      ],
+      "context_chars": 555,
+      "control_context": null,
+      "text_sha256": "2733c986ab6ec9ea4347c93fc66658af598260ac643cc6c3bd9775d20aca12fc",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nalkowska-granica/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B07:p01590",
+      "book_id": "B07",
+      "work_group_id": "B07",
+      "author": "Gabriela Zapolska",
+      "title": "Kobieta bez skazy",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "24",
+      "paragraph_index": 1590,
+      "target_text": "Porwała się i równocześnie, gdy stanęła na ziemi, odzyskała całą już i zupełną równowagę. — Owinęła się w szlafrok, ale tak umiejętnie, że przez delikatną jedwabną osłonę wydawała się jeszcze bardziej nagą niż poprzednio. — Z całą godnością znieważonej burżuazki przeszła na drugą stronę pokoju.",
+      "context": [
+        {
+          "paragraph_index": 1587,
+          "text": "— Otwarcie, szczerze, bez zastrzeżeń…"
+        },
+        {
+          "paragraph_index": 1588,
+          "text": "Wyprężyła się nagle i pchnęła go jednym rzutem rąk."
+        },
+        {
+          "paragraph_index": 1589,
+          "text": "Coś, jakby krzyk, jakby łkanie, wydarło się jej z piersi. — Niewiadomo, czy był to jęk rozpaczy, czy krzyk triumfu zwycięzcy."
+        }
+      ],
+      "context_chars": 213,
+      "control_context": null,
+      "text_sha256": "de791c929f1228a92dfacb8c882d2169d5947f74b9a30e6a427fac06092c7a45",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/zapolska-kobieta-bez-skazy/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B08:p00230",
+      "book_id": "B08",
+      "work_group_id": "B08",
+      "author": "Eliza Orzeszkowa",
+      "title": "Dziurdziowie",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "3",
+      "paragraph_index": 230,
+      "target_text": "Pietrusia wrzuciła w ogień starą miotłę, a gdy dnia tego Kowalczuk przyszedł istotnie do chaty Piotra, uwierzyła święcie w cudowną skuteczność tego środka i doradzała go potém wszystkim rówieśnicom swoim. I czy jednę również dziwną i jeszcze dziwniejszą rzecz Pietrusia ludziom mówiła i doradzała? O tych wszystkich rzeczach dowiedziała się od babki, a ponieważ ustawicznie trzepała językiem, niczego w tajemnicy nie zachowała i nie pomyślała nawet nigdy o tajeniu się z czémkolwiek, jednak pomimo wczesnéj mądrości swéj, nie odgadła raz wróżby, która tyczyła się własnéj jéj doli. Dnia pewnego chleb z pieca łopatą dostawała. Zazwyczaj pieczenie chleba udawało się wybornie. Doświadczone nawet gospodynie, dziwowały się zawsze doskonałości jéj pieczywa, szepcąc pomiędzy sobą, że chyba jéj jakaś *siła* dopomaga, kiedy tak nigdy w niczém nie chybi. Siłą tą była istotnie pilność i zręczność dziewczyny, która gdy cokolwiek robiła, to już całą duszą i dziwną zgrabnością. To téż i teraz, bochny chleba jeden po drugim ukazywały się na łopacie i z łopaty zsuwały się na stół, rumiane, pulchne, w miarę wypieczone, pachnące tak, że aż izba cała zapachniała. Dobry kęs chleba — wesele chłopa. Piotr, siedząc na ławie, z łokciami o stół opartemi, uśmiechał się w zwykły sobie sposób łagodny i poważny; wciąż jeszcze niedomagająca Piotrowa, piorąc jednak u pieca grube szmaty, z uśmiechem téż o czémś prawiła; dwaj dorastający chłopcy, hałasując, palcami pulchności chleba probowali i jedna tylko doskonała piekarka nie śmiała się i nie uśmiechała nawet. Tak ważną czynność jak wydobywanie z pieca chleba, spełniała ona zawsze z policzkami rozognionemi od gorąca, z rękawami koszuli zawiniętemi po łokieć, z wydętemi wargami i trochę nawet zmarszczoném czołem. Nagle krzyknęła:",
+      "context": [
+        {
+          "paragraph_index": 227,
+          "text": "— Rzuć wiennik do ognia."
+        },
+        {
+          "paragraph_index": 228,
+          "text": "— A na co? — zadziwiła się Pietrusia."
+        },
+        {
+          "paragraph_index": 229,
+          "text": "— Rzuć wiennik do ognia, — powtórzyła stara, — jak spalisz *wiennik*, goście będą."
+        }
+      ],
+      "context_chars": 143,
+      "control_context": null,
+      "text_sha256": "0f6c9691f47cad19105d704680efde20cd426c012152c32959c22135a199bea2",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dziurdziowie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B08:p01043",
+      "book_id": "B08",
+      "work_group_id": "B08",
+      "author": "Eliza Orzeszkowa",
+      "title": "Dziurdziowie",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "8",
+      "paragraph_index": 1043,
+      "target_text": "Powiedział to takim tonem, że Klemens nie nalegał dłużéj, przyklęknął, przeżegnał się, dwa razy ziemię pocałował i z kościoła wyszedł. Ale Piotr nie odzyskał już uprzedniego nastroju ducha. Coś go korcić i niepokoić zaczęło. Ramionami wzruszał, oglądał się, nakoniec z klęczek powstał i kilka razy jeszcze uderzywszy się w piersi, kościół opuszczał. W kruchcie spotkał się ze Stepanem, który palce w wodzie święconéj zatapiał.",
+      "context": [
+        {
+          "paragraph_index": 1040,
+          "text": "Odtrącił syna ramieniem i znowu pochylał się nad ziemią, ale Klemens za kożuch go pociągnął."
+        },
+        {
+          "paragraph_index": 1041,
+          "text": "— *Chadzi*, tatku, a to targ stracim…"
+        },
+        {
+          "paragraph_index": 1042,
+          "text": "— *Skaży* starszynie, żeby sam do kościoła szedł i ludziom Panu Bogu modlić się nie przeszkadzał…"
+        }
+      ],
+      "context_chars": 226,
+      "control_context": null,
+      "text_sha256": "3d30da28e67c4fd75500eacd66e1ec067e12e2f7280e702917c492dae7115758",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/dziurdziowie/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B09:p01977",
+      "book_id": "B09",
+      "work_group_id": "B09",
+      "author": "Maria Rodziewiczówna",
+      "title": "Dewajtis",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "7",
+      "paragraph_index": 1977,
+      "target_text": "Zapytanie ułożone było w ozdobnym stylu polsko-niemieckich szablonowych rozmówek; zapewne dlatego nie zrozumiały go zaściankowe piękności. Spojrzały po sobie, po obcych, miejskich panach i pierzchnęły jak stado saren w gęstwinę wiśniowych pędów.",
+      "context": [
+        {
+          "paragraph_index": 1974,
+          "text": "Nikt by nie uwierzył, co za skutek piorunujący wywrze ta sentymentalna melodia! Na pierwszy dźwięk kilkoro dzieci, gapiących się na ulicy, pierzchło jak stadko wróbli po strzale. Grenis, zajęty osadzaniem roju, zadygotał jak w febrze, ludzie wracający z pola lub siedzący na progu sąsiednich domostw obejrzeli się trwożnie i skryli co rychlej, zamykając szczelnie drzwi, a natomiast w Marka zagrodzie zapanował ruch nadzwyczajny. Gromadka długouchych królików wyskoczyła na podwórze do nóg starego, przymaszerował żuraw pośpiesznie, przerwał kokietowanie kur rudy Robak, rzuciła orzech czerwona Żywusia, Igiełko nawet raczył przerwać chrupanie cukru…"
+        },
+        {
+          "paragraph_index": 1975,
+          "text": "Wszystko skupiło się dokoła wielkiego czarodzieja i z natężeniem spoglądało mu w oczy. W dodatku szpak wołał wielkim głosem, a kos, jak umiał, naśladował, gwiżdżąc, pieśń o Filonie."
+        },
+        {
+          "paragraph_index": 1976,
+          "text": "W tymże czasie Irenka Orwid i Clarke Marwitz wkraczali pieszo do zaścianka. U pierwszej zagrody przystanęli i panienka spytała kilkorga dziewcząt śpiewających w ogródku, gdzie mieszka Marek Czertwan."
+        }
+      ],
+      "context_chars": 1030,
+      "control_context": null,
+      "text_sha256": "64fc477664aa69d23c20ea0f4dfda1b3e80ebedc1f036a264101fb6b4c49873a",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/rodziewiczowna-dewajtis/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B09:p02200",
+      "book_id": "B09",
+      "work_group_id": "B09",
+      "author": "Maria Rodziewiczówna",
+      "title": "Dewajtis",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "7",
+      "paragraph_index": 2200,
+      "target_text": "I pomyślał ze wstydem, że jego wszystkie smutki, niedole, troski niczym były przy rozpaczy i żalu tego dziecka czteroletniego, szukającego darmo ratunku u piersi zmarłej matki, w tę noc straszną.",
+      "context": [
+        {
+          "paragraph_index": 2197,
+          "text": "Wypełzłam z posłania, dygocąc, jak w febrze, szukam rodziców, opieki, wołam z cicha: „mamo, mamo!”. Nikt mi nie odpowiedział, bo nie było żywego ducha w matczynym ciele, co obok leżało na ziemi i stygło już!…"
+        },
+        {
+          "paragraph_index": 2198,
+          "text": "Nie mogła mówić dalej. Zbladła aż do ust, a z oczu, jak perły, padały łzy na splecione kurczowo dłonie; członki drżały okropnym wrażeniem."
+        },
+        {
+          "paragraph_index": 2199,
+          "text": "Czertwan już teraz śmiało na nią patrzał. Cała ta ohydna scena mordu odbiła mu się w duszy, jakby ją wspólnie widział i razem cierpiał."
+        }
+      ],
+      "context_chars": 481,
+      "control_context": null,
+      "text_sha256": "c64a1bb87bf0bb33f7e2cc0c576c9604abdfd32d285cd526c016dc8b47e4b753",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/rodziewiczowna-dewajtis/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B10:p01101",
+      "book_id": "B10",
+      "work_group_id": "B10",
+      "author": "Henryk Sienkiewicz",
+      "title": "Bez dogmatu",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "103",
+      "paragraph_index": 1101,
+      "target_text": "Ale to wszystko, co piszę i myślę, załatwiam za pomocą jakiejś cząstki mojej myślącej istoty; reszta jest przy Anielce. W tej chwili widzę jeszcze światło, padające z jej pokoju na krzewy berberysu, rosnące pod oknem. Moja biedna, miewa także bezsenne noce! Widziałem, jak dziś zdrzemnęła się nad robotą. W wielkim fotelu wydawała mi się malutka i oddychała głęboko ze zmęczenia. Miałem dla niej takie uczucie, jakby to było moje dziecko.",
+      "context": [
+        {
+          "paragraph_index": 1100,
+          "text": "Czasem bierze mnie ochota dać do czytania ten pamiętnik Anielce, ale nie zrobię tego. Litość jej dla mnie możeby potem wzrosła, ale miłość musiałaby się zmniejszyć. Gdyby Anielka została moją, szukałaby we mnie oparcia, uspokojenia i niezachwianej wiary za dwoje, że to tak właśnie być powinno, że tak jest dobrze; tymczasem znalazłaby i co do tego zwątpienie. Przypuszczam zresztą, że chociażby zrozumiała wszystko, co się we mnie działo i dzieje, wielu rzeczy nie mogłaby odczuć. My jesteśmy takie dwie różne istoty! Oto naprzykład ja, nawet wówczas, kiedy popadam w mistycyzm, kiedy sobie mówię, iż wszystko jest możliwe, wyobrażam sobie życie zaświatowe, nie według ogólnych pojęć, a zatem — o ile te ogólne pojęcia można nazwać normalnemi — nienormalnie. Dlaczego? Jeśli wszystko jest możliwe, to tak samo jest możliwe piekło, czyściec i niebo, jak moje blade, a jasne pola! A przytem wizye Danta są przecie większe i wspanialsze od moich. Więc dlaczego? Z dwóch powodów. Oto naprzód dlatego, że mój sceptycyzm, który zatruwa się własnem zwątpieniem, jak skorpion własnym jadem, ma jednak dość siły, żeby wyłączyć z różnorodnych przypuszczeń pojęcie proste i ogólnie przyjęte — a powtóre?… Powtóre, że w tych dantejskich przegrodach nie umiem sobie wyobrazić siebie i Anielki razem… Takiego życia nie chcę…"
+        }
+      ],
+      "context_chars": 1311,
+      "control_context": null,
+      "text_sha256": "1545ecc1e59fd14b24bb3227cc289dfd3233de3db4dc74491fd21660770b6819",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bez-dogmatu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B10:p01350",
+      "book_id": "B10",
+      "work_group_id": "B10",
+      "author": "Henryk Sienkiewicz",
+      "title": "Bez dogmatu",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "126",
+      "paragraph_index": 1350,
+      "target_text": "Jadąc, rozmyślałem nad moim stosunkiem do Anielki tak silnie, że anim się spostrzegł, kiedy przyjechaliśmy do Lend-Gastein. W Lend zastałem mnóstwo ludzi rannych i zabitych z powodu wypadku na bocznej linii do Zell am See; ale zaledwiem siadł do powozu, i to wrażenie, jakie mi sprawił widok ran i krwi, przeszło bez śladu i znów myślałem tylko o naszym stosunku. Miałem poczucie, że potrzebuje on jakiejś reformy, że trzeba coś zrobić koniecznie, inaczej stanie się coś złego ze mną i z Anielką. Ale co należało uczynić? Widziałem jasno tylko jedno: że ona męczy i zabija mnie, a ja ją, bo gdy ja dążę do wszystkiego, a ona nie zgadza się na nic, tworzy się przez to takie rozdarcie między nami, taki dramat, że lepiejby dla niej było rzucić się w wodospady Achy, a dla mnie zlecieć wraz z powozem i końmi w przepaść. A oprócz tego doszedłem do przekonania, że nawet taka kobieta, która nie zgadza się na nic, musi wpaść w wewnętrzną straszną rozterkę, jeśli pokocha ją człowiek obcy. Bo oto Anielka nie zrobiła mi nigdy najmniejszego ustępstwa, a jednak ja od czasu do czasu całuję jej ręce i nogi, jednak musi słuchać moich wyznań — i musi mieć cały szereg tajemnic przed matką i mężem; musi się przytem strzedz, pilnować, czuwać nad sobą i nademną, nigdy nie wiedząc, dokąd mogę się posunąć. Życie w tych warunkach staje się dla nas obojga niemożliwe. Trzeba to skończyć.",
+      "context": [
+        {
+          "paragraph_index": 1349,
+          "text": "Zastanowiwszy się jednak głębiej, spostrzegłem, że i w tych lepszych myślach egoizm mój gra pewną rolę. Oto przewidywałem, że Kromicki, dostawszy pieniędzy, wyjedzie zaraz z Gasteinu i uwolni mnie od wszystkich mąk, jakie mi zadaje obecność jego przy Anielce. Anielka zostanie sama wobec mego uczucia, z wdzięcznością w sercu dla mnie, z pewną niechęcią, a może i oburzeniem dla Kromickiego, choćby za to, że przyjął moją pomoc. Zdawało mi się, że położenie takie otwiera przedemną nowe widnokręgi. Przedewszystkiem jednak chciało mi się pozbyć Kromickiego za wszelką cenę."
+        }
+      ],
+      "context_chars": 573,
+      "control_context": null,
+      "text_sha256": "faff5d068d81e5c649dd4a2d28415f4d0a673211ce0eb6fabd7d060c97df9145",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bez-dogmatu/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B12:p00946",
+      "book_id": "B12",
+      "work_group_id": "B12",
+      "author": "Urke Nachalnik",
+      "title": "W matni",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "5",
+      "paragraph_index": 946,
+      "target_text": "Wywiadowcy zabrali się do roboty. Nie znaleźli jednak nic podejrzanego. I wkrótce opuścili mieszkanko. Tej nocy, jak się okazało, w całym domu przeprowadzano rewizje, w związku z doniesieniem konfidenta, że w tej kamienicy miała się mieścić tajemna fabryczka pieniędzy.",
+      "context": [
+        {
+          "paragraph_index": 943,
+          "text": "— Panowie w jakiej sprawie? — zapytał."
+        },
+        {
+          "paragraph_index": 944,
+          "text": "— Mamy nakaz przeprowadzenia rewizji."
+        },
+        {
+          "paragraph_index": 945,
+          "text": "— Proszę bardzo."
+        }
+      ],
+      "context_chars": 91,
+      "control_context": null,
+      "text_sha256": "d8e7f74f9712e919761dd8bfd682ef0cb91b765b66599633373efe9724f5c97c",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nachalnik-w-matni/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B12:p01592",
+      "book_id": "B12",
+      "work_group_id": "B12",
+      "author": "Urke Nachalnik",
+      "title": "W matni",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "9",
+      "paragraph_index": 1592,
+      "target_text": "W tych pensjonatach uchodzili za rekonwalescentów. Wśród rozleniwionych gości pensjonatów trudno było rozróżnić członków bandy Krygiera.",
+      "context": [
+        {
+          "paragraph_index": 1589,
+          "text": "I znów minęło kilka tygodni. Jesień ustąpiła miejsce zimie."
+        },
+        {
+          "paragraph_index": 1590,
+          "text": "Ludzie nocy przywitali zimę z otwartymi ramionami. Zbliżał się dla nich upragniony sezon."
+        },
+        {
+          "paragraph_index": 1591,
+          "text": "Krygier nie rezygnował ze swoich planów. Nie mieszkał w Warszawie. Przeniósł się do jednego z luksusowych pensjonatów podmiejskich, gdzie zamieszkał w charakterze gościa. Również pozostali członkowie jego bandy ulokowali się każdy w jednym z pensjonatów na „linii”."
+        }
+      ],
+      "context_chars": 413,
+      "control_context": null,
+      "text_sha256": "0084ae2693dbe77c78fe48a312b687adfc40eeef01a82fa2986872d308ea44d4",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/nachalnik-w-matni/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B13:p02421",
+      "book_id": "B13",
+      "work_group_id": "B13",
+      "author": "Helena Mniszkówna",
+      "title": "Trędowata, tom I",
+      "split": "test",
+      "selection_stratum": "original_polish",
+      "structural_region": "19",
+      "paragraph_index": 2421,
+      "target_text": "Jednakże dla wszystkich za mało było miejsca w błękitnej; ordynat skinął, aby podprowadzono pąsową gondolę. Sam usadowił w niej księżnę babkę i pana Macieja, po czym spytał:",
+      "context": [
+        {
+          "paragraph_index": 2418,
+          "text": "— Wybór łodzi zależy wyłącznie od pań."
+        },
+        {
+          "paragraph_index": 2419,
+          "text": "— Więc jedźmy tą błękitną."
+        },
+        {
+          "paragraph_index": 2420,
+          "text": "Waldemar skinął na wioślarzy, a ci, poubierani w pasiaste koszule, podprowadzili natychmiast błękitną łódź pod kamienne schodki. Biały maszt łopotał, poruszany wiatrem, fala cicho pluskała, kołysząc łódką; zagięty jej dziób rytmicznym ruchem zdawał się kłaniać towarzystwu."
+        }
+      ],
+      "context_chars": 337,
+      "control_context": null,
+      "text_sha256": "dda658d248f29ea31e0d88fae6042e29c149ed869a60dff51bd2c34b71ed2346",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/mniszkowna-tredowata-tom-i/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B15:p00216",
+      "book_id": "B15",
+      "work_group_id": "B15",
+      "author": "Joseph Conrad",
+      "title": "Tajny agent",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "3",
+      "paragraph_index": 216,
+      "target_text": "Stevie przełknął głośno to przerażające twierdzenie i naraz, jakby pod wpływem szybkiej trucizny, osunął się, siadając bezwładnie na schodkach prowadzących do kuchni.",
+      "context": [
+        {
+          "paragraph_index": 213,
+          "text": "— Nic — burknął z kanapy pan Verloc, którego znienawidzone słowo pobudziło tylko do mruknięcia: „Cholera”."
+        },
+        {
+          "paragraph_index": 214,
+          "text": "Jadowity bełkot bezzębnego terrorysty rozległ się znowu."
+        },
+        {
+          "paragraph_index": 215,
+          "text": "— Wiecie, jak bym nazwał współczesne stosunki ekonomiczne? Ludożerstwem. Ni mniej, ni więcej! Wyzyskiwacze po prostu sycą swoją chciwość drgającym mięsem i ciepłą krwią ludu."
+        }
+      ],
+      "context_chars": 336,
+      "control_context": null,
+      "text_sha256": "90c00015c5f0c03d40a87701935e589ddcbc22c62063a101575521151e3b9677",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/conrad-tajny-agent/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B15:p01394",
+      "book_id": "B15",
+      "work_group_id": "B15",
+      "author": "Joseph Conrad",
+      "title": "Tajny agent",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "11",
+      "paragraph_index": 1394,
+      "target_text": "Tak przemawiał pan Verloc, wytężając umysł, aby rozwiązać zręcznie i przezornie zagadnienia przyszłości. Jego głos był ponury, albowiem pan Verloc miał trafne wyczucie położenia. Stało się wszystko to, czego chciał uniknąć. Przyszłość wyglądała niepewnie. Widać stracił chwilowo głowę, zastraszony okrutnym wybrykiem pana Władimira. Ale cóż w tym dziwnego, gdy mężczyzna mający już po czterdziestce wpada w rozterkę ze strachu przed utratą posady, zwłaszcza jeśli jest tajnym agentem politycznym i jeśli się czuł zupełnie bezpieczny, świadom swych niepoślednich walorów oraz szacunku wysoko postawionych osobistości. Więc nie można było panu Verlocowi się dziwić.",
+      "context": [
+        {
+          "paragraph_index": 1393,
+          "text": "— Nie mam ci tego za złe. Ja im teraz pokażę! Kiedy już się znajdę pod kluczem, będę mógł mówić bezpiecznie… rozumiesz? Musisz przygotować się na to, że będziemy rozłączeni przez dwa lata — ciągnął tonem szczerej troski. — Łatwiej to zniesiesz ode mnie. Będziesz miała coś do roboty, podczas gdy ja… Posłuchaj mnie, Winnie: przez dwa lata musisz sama prowadzić ten interes. Znasz się na tym dostatecznie. Masz dobrą głowę. Dam ci znać, kiedy przyjdzie czas na sprzedaż sklepu. Trzeba wziąć się do tego nadzwyczaj ostrożnie. Towarzysze będą cię przez cały czas mieli na oku. Musisz być zręczna, tak jak ty to potrafisz, i milcząca jak grób. Nie zdradzisz się przed nikim. Nie mam ochoty, żeby mi dali po łbie albo żgnęli mnie w plecy, gdy wyjdę z więzienia."
+        }
+      ],
+      "context_chars": 756,
+      "control_context": null,
+      "text_sha256": "41d1e9c5c9657781dc14dc76148005ff347d6e0f35341827630f850f57bb705f",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/conrad-tajny-agent/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B16:p00493",
+      "book_id": "B16",
+      "work_group_id": "B16",
+      "author": "Franz Kafka",
+      "title": "Proces",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "3",
+      "paragraph_index": 493,
+      "target_text": "Byli już w korytarzu, tuż przed oskarżonym, którego K. zagadnął wcześniej. K. czuł wobec niego niemal zażenowanie; przedtem stał przed nim taki wyprostowany, teraz zaś musiało go wspierać tych dwoje ludzi, informator balansował jego kapeluszem w rozcapierzonych palcach, potargane włosy oblepiały mu spocone czoło.",
+      "context": [
+        {
+          "paragraph_index": 491,
+          "text": "— Może to wyglądać tak — szepnęła mu dziewczyna do ucha, gdy zbliżali się do korytarza — jakby mi szczególnie zależało na tym, żeby ukazać informatora w dobrym świetle, proszę mi jednak wierzyć, że pragnę tylko powiedzieć prawdę. Jego serce bynajmniej nie jest z kamienia. Nie ma obowiązku wyprowadzać stąd chorych, a jednak to robi, jak sam pan widzi. Może w gruncie rzeczy żadne z nas nie jest bez serca, może wszyscy chętnie byśmy pomogli, ale jako urzędnicy sądowi zbyt łatwo uchodzimy za takich, którzy nikomu nie chcą pomagać. Wręcz cierpię z tego powodu."
+        },
+        {
+          "paragraph_index": 492,
+          "text": "— Nie zechce pan na chwilę przysiąść? — zapytał informator."
+        }
+      ],
+      "context_chars": 620,
+      "control_context": null,
+      "text_sha256": "a2fb887e02b620a24fede1930cfe56bde71df65bcc508639e77cc85ca3d1ac2e",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/kafka-proces/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B16:p00761",
+      "book_id": "B16",
+      "work_group_id": "B16",
+      "author": "Franz Kafka",
+      "title": "Proces",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "6",
+      "paragraph_index": 761,
+      "target_text": "— Nie. Nie jest ani łagodna, ani uprzejma, ani też nie potrafiłaby się dla mnie poświęcić. Zresztą niczego takiego od niej dotąd nie wymagałem. Ba, nawet nie przyglądałem się temu zdjęciu tak dokładnie jak pani.",
+      "context": [
+        {
+          "paragraph_index": 759,
+          "text": "Wyciągnął zdjęcie Elsy na prośbę Leni, która skulona na jego kolanach zaczęła się w nie wpatrywać. Była to fotografia migawkowa: Elsę uchwycono tuż po tym, jak wirowała tańcu, co tak uwielbiała robić w winiarni; fałdy jej spódnicy wciąż jeszcze unosiły się wokół niej, ręce wsparła na swoich krzepkich biodrach, śmiała się, odchylając głowę do tyłu i spoglądając w bok. Nie można było zobaczyć, do kogo właściwie skierowany był ten śmiech."
+        },
+        {
+          "paragraph_index": 760,
+          "text": "— Mocno ją zasznurowali — stwierdziła Leni, wskazując miejsce, gdzie jej zdaniem było to widoczne. — Nie podoba mi się, jest niezdarna i nieokrzesana. Może wobec pana bywa łagodna i uprzejma, jak można wnosić z tego zdjęcia. Takie wielkie, krzepkie dziewczyny często nie potrafią niczego poza byciem łagodnymi i miłymi. Ale czy ona potrafiłaby się dla pana poświęcić?"
+        }
+      ],
+      "context_chars": 806,
+      "control_context": null,
+      "text_sha256": "0144b2226398b4ab5c28d6ea872e27f070a1972b235a7fd6ae42491fd722ac2c",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/kafka-proces/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B17:p00866",
+      "book_id": "B17",
+      "work_group_id": "B17",
+      "author": "Charlotte Brontë",
+      "title": "Dziwne losy Jane Eyre",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "11",
+      "paragraph_index": 866,
+      "target_text": "— O tak, ta rodzina zawsze tu była szanowana. Prawie wszystka ziemia w tej okolicy, jak daleko pani okiem sięgnie, od czasów niepamiętnych należała do Rochesterów.",
+      "context": [
+        {
+          "paragraph_index": 863,
+          "text": "— Czy pan Rochester jest wymagający i wybredny?"
+        },
+        {
+          "paragraph_index": 864,
+          "text": "— Nie powiedziałabym, ale ma swoje pańskie gusty i przyzwyczajenia i chciałby, żeby odpowiednio do tego kierować sprawami."
+        },
+        {
+          "paragraph_index": 865,
+          "text": "— Czy pani go lubi? Czy jest ogólnie lubiany?"
+        }
+      ],
+      "context_chars": 214,
+      "control_context": null,
+      "text_sha256": "cdace8651079a318cb762f43d052ed4a14e6a0b2bb57863242f128b836050808",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bronte-dziwne-losy-jane-eyre/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B17:p03845",
+      "book_id": "B17",
+      "work_group_id": "B17",
+      "author": "Charlotte Brontë",
+      "title": "Dziwne losy Jane Eyre",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "36",
+      "paragraph_index": 3845,
+      "target_text": "Przekradłam się wzdłuż niższego muru pod sadem i zawróciłam na rogu, w tym miejscu znajdowała się brama, wychodząca na łąkę, między dwoma filarami uwieńczonymi kamiennymi kulami. Spoza filaru mogłam spokojnie wyjrzeć i objąć okiem cały front domu. Wysunęłam głowę ostrożnie, pragnąc się przekonać, czy story w sypialniach już podniesione. Blanki, okna, długi front — wszystko mogłam widzieć z tego ukrytego stanowiska.",
+      "context": [
+        {
+          "paragraph_index": 3844,
+          "text": "Na koniec ukazały się laski, wronie gniazda zaczerniły się gęsto, głośne krakanie przerwało poranną ciszę. Ogarnęła mnie przedziwna szczęśliwość, śpieszyłam naprzód. Jeszcze jedno pole, jeszcze jedna droga, a oto mury podwórza, tylne zabudowania i drzewa z wronimi gniazdami jeszcze mi zasłaniają sam dwór. „Naprzód rzucić muszę okiem na dom z frontu, bo tam blanki jego uderzą oko od razu szlachetnym wyrazem, bo tam będę mogła odróżnić okno mojego pana. Może będzie stał w oknie? On wcześnie wstaje, może teraz przechadza się po sadzie albo po brukowanej dróżce przed domem? Gdybym tylko mogła zobaczyć… Przez chwilę tylko! Przecież nie oszalałam chyba do tego stopnia, żeby do niego polecieć? Nie wiem… Nie jestem pewna. A gdyby nawet… Co wtedy? Bóg z nim! Co wtedy? Komu by się krzywda stała, gdybym raz jeszcze zaczerpnęła życia z jego spojrzenia? Ależ ja od zmysłów odchodzę, on może w tej chwili ogląda wschód słońca nad Pirenejami albo na burzliwych morzach południowych…”."
+        }
+      ],
+      "context_chars": 981,
+      "control_context": null,
+      "text_sha256": "6406d696072cfb20f8e931563ab83c38389b3ce15e414afd270a83faa21d8d46",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/bronte-dziwne-losy-jane-eyre/",
+      "rights": "Domena publiczna"
+    },
+    {
+      "schema_version": "items/1",
+      "item_id": "wl:B18:p02231",
+      "book_id": "B18",
+      "work_group_id": "B18",
+      "author": "Jules Verne",
+      "title": "20 000 mil podmorskiej żeglugi",
+      "split": "test",
+      "selection_stratum": "polish_translation",
+      "structural_region": "32",
+      "paragraph_index": 2231,
+      "target_text": "Transport ten miał zawinąć do Kadyksu; admirał jednak, dowiedziawszy się, że flota angielska krąży na tamtych wodach, postanowił zawinąć do jednego z portów francuskich.",
+      "context": [
+        {
+          "paragraph_index": 2230,
+          "text": "Hiszpania musiała stawiać opór tej koalicji. Była jednak prawie zupełnie pozbawiona żołnierzy i marynarzy. Za to nie brakło jej pieniędzy, pod warunkiem wszakże, iż jej galiony naładowane złotem i srebrem amerykańskim dopłyną do jej portów. Owóż pod koniec roku 1702 oczekiwała sutego dowozu, który Francja eskortowała flotą złożoną z dwudziestu trzech okrętów pod dowództwem admirała Chateau-Renaud, gdyż marynarki sprzymierzone przebiegały wówczas wody Atlantyku."
+        }
+      ],
+      "context_chars": 465,
+      "control_context": null,
+      "text_sha256": "4645b4d248e039175e4e21675a2d856694f3e423918322ca13444bc6021a5d3d",
+      "source_url": "https://wolnelektury.pl/katalog/lektura/20-000-mil-podmorskiej-zeglugi/",
+      "rights": "Domena publiczna"
+    }
+  ],
+  "endpoint": "https://script.google.com/macros/s/AKfycbzWvbD4nZ_Mz3VDvDmkpCab16jH10zjue59K2fjTYvR3OjsEEB-w-J8YeTWVSLKtoKWQg/exec",
+  "token": "CwZwDWDbxkLfaQ-lgK3W9zpqL0kiEXC2",
+  "demo": false,
+  "package_id": "paczka_test_02",
+  "items_sha256": "334aee66c416f4f3a8f2978660971d2f7cb299c5b936de0b72a1991ed04e5d5c"
+}
