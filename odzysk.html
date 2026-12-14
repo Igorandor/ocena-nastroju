@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odzyskiwanie odpowiedzi</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; background: #f4f5f7; color: #1b2430; line-height: 1.45; }
+  h1 { font-size: 1.3rem; margin: 0 0 12px; }
+  .card { background: #fff; border: 1px solid #d5d9e0; border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+  button { font-size: 1rem; padding: 10px 14px; border-radius: 8px; border: 1px solid #1d6b46; background: #1d6b46; color: #fff; margin: 6px 6px 6px 0; }
+  button.sec { background: #fff; color: #1d6b46; }
+  textarea { width: 100%; box-sizing: border-box; height: 160px; font-family: monospace; font-size: 12px; }
+  .ok { color: #1d6b46; } .err { color: #b3261e; } .muted { color: #5b6573; font-size: .9rem; }
+  pre { white-space: pre-wrap; word-break: break-word; font-size: 12px; background: #f4f5f7; padding: 8px; border-radius: 6px; max-height: 220px; overflow: auto; }
+</style>
+</head>
+<body>
+<h1>Odzyskiwanie odpowiedzi</h1>
+<p class="muted">Otwórz tę stronę w tej samej aplikacji i przeglądarce, w której oceniałeś. Strona niczego nie usuwa.</p>
+<div id="list"></div>
+<script>
+const TOKEN = 'CwZwDWDbxkLfaQ-lgK3W9zpqL0kiEXC2';
+const PREFIX = 'proza-va:online/1:';
+const list = document.getElementById('list');
+
+function envelopes() {
+  const out = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (!k || !k.startsWith(PREFIX) || k.endsWith(':lock')) continue;
+    try {
+      const env = JSON.parse(localStorage.getItem(k));
+      if (env && env.session) out.push({key: k, env, archive: k.includes(':archive:')});
+    } catch (e) { /* pomijamy uszkodzone */ }
+  }
+  return out;
+}
+
+function records(env) {
+  const sid = env.session.session_id, st = env.state || {ratings: [], revisions: []};
+  const recs = [{type: 'session', record: env.session}];
+  for (const r of (st.ratings || [])) recs.push({type: 'rating', record: Object.assign({}, r, {session_id: sid})});
+  for (const r of (st.revisions || [])) recs.push({type: 'rating', record: Object.assign({}, r.rating, {session_id: sid, original_rating_id: r.original_rating_id, reason: r.reason})});
+  const total = (st.ratings || []).length;
+  const n = Array.isArray(env.session.order) ? env.session.order.length : (typeof env.session.order === 'string' ? JSON.parse(env.session.order).length : null);
+  if (env.completed_at && total === n) recs.push({type: 'completed', record: {session_id: sid, completed_at: env.completed_at}});
+  return recs;
+}
+
+function endpointOf(key) {
+  const enc = key.split(':archive:')[0].split(':').pop();
+  return decodeURIComponent(enc);
+}
+
+async function resend(item, logEl) {
+  const ep = endpointOf(item.key);
+  const recs = records(item.env);
+  logEl.textContent = 'Wysyłam ' + recs.length + ' rekordów...\n';
+  let okCount = 0;
+  for (const [i, e] of recs.entries()) {
+    try {
+      const res = await fetch(ep, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, credentials: 'omit', redirect: 'follow',
+                                   body: JSON.stringify({type: e.type, token: TOKEN, record: e.record})});
+      const txt = await res.text();
+      let js = null; try { js = JSON.parse(txt); } catch (_) {}
+      if (js && js.ok === true) { okCount++; logEl.textContent += (i + 1) + '. ' + e.type + (e.record.item_id ? ' ' + e.record.item_id : '') + ': OK\n'; }
+      else { logEl.textContent += (i + 1) + '. ' + e.type + (e.record.item_id ? ' ' + e.record.item_id : '') + ': BŁĄD: ' + (js ? js.error : txt.slice(0, 200)) + '\n'; }
+    } catch (err) {
+      logEl.textContent += (i + 1) + '. ' + e.type + ': BŁĄD POŁĄCZENIA: ' + err + '\n';
+    }
+  }
+  logEl.textContent += '\nPotwierdzone: ' + okCount + ' z ' + recs.length + '. Zrób zrzut ekranu tego okna i wyślij organizatorowi.';
+}
+
+function render() {
+  const items = envelopes();
+  if (!items.length) {
+    list.innerHTML = '<div class="card err">Nie znaleziono żadnych zapisanych odpowiedzi w tej przeglądarce. Upewnij się, że otwierasz tę stronę tam, gdzie oceniałeś (np. z tej samej rozmowy w Messengerze).</div>';
+    return;
+  }
+  for (const it of items) {
+    const s = it.env.session, st = it.env.state || {};
+    const card = document.createElement('div'); card.className = 'card';
+    const pk = s.package_id || '(bez paczki)';
+    const nr = (st.ratings || []).length;
+    card.innerHTML = '<b>' + pk + '</b> · ' + s.pseudonym + (it.archive ? ' · (archiwum)' : '') +
+      '<div class="muted">sesja ' + s.session_id.slice(0, 8) + ' · ocen: ' + nr + ' · w kolejce: ' + (it.env.queue || []).length + ' · wysłanych wg przeglądarki: ' + (it.env.sent || []).length + '</div>';
+    const b1 = document.createElement('button'); b1.textContent = 'Wyślij ponownie do arkusza';
+    const b2 = document.createElement('button'); b2.className = 'sec'; b2.textContent = 'Kopiuj odpowiedzi';
+    const log = document.createElement('pre'); log.hidden = true;
+    const ta = document.createElement('textarea'); ta.hidden = true; ta.readOnly = true;
+    ta.value = JSON.stringify({session: s, ratings: st.ratings || [], revisions: st.revisions || [], completed_at: it.env.completed_at || null});
+    b1.onclick = async () => { b1.disabled = true; log.hidden = false; await resend(it, log); b1.disabled = false; };
+    b2.onclick = async () => {
+      ta.hidden = false; ta.focus(); ta.select();
+      let done = false;
+      try { await navigator.clipboard.writeText(ta.value); done = true; } catch (_) { try { done = document.execCommand('copy'); } catch (__) {} }
+      b2.textContent = done ? 'Skopiowano – wklej w wiadomości do organizatora' : 'Zaznacz tekst poniżej i skopiuj ręcznie';
+    };
+    card.append(b1, b2, log, ta);
+    list.append(card);
+  }
+}
+render();
+</script>
+</body>
+</html>
