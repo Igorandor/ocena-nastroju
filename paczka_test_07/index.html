@@ -280,10 +280,14 @@ function shuffledOrder(itemIds, seed) {
     <form id="onlineStartForm">
       <fieldset id="onlineProfile">
         <legend>Udział w badaniu</legend>
-        <label class="block"><input id="onlineConsent" type="checkbox" required> Rozumiem, że udział jest dobrowolny, mogę przerwać w każdej chwili, a moje oceny zapisują się pod pseudonimem w arkuszu organizatora.</label>
+        <p id="onlineOnceNote" style="margin:.25rem 0 .75rem;padding:.55rem .8rem;background:#eef3f9;border-left:4px solid #18334d;border-radius:.25rem">Masz kilka paczek? We wszystkich wpisuj <strong>ten sam pseudonim</strong>. Wiek i krótki opis wystarczy podać raz, przy dowolnej paczce.</p>
+        <label class="block"><input id="onlineConsent" type="checkbox" required> Rozumiem, że udział jest dobrowolny, mogę przerwać w każdej chwili, a moje oceny i podane niżej informacje zapisują się pod pseudonimem w arkuszu organizatora.</label>
         <label class="block">Pseudonim <input id="onlinePseudonym" required minlength="2" maxlength="32" pattern="[A-Za-z0-9_\-]{2,32}" autocomplete="off" aria-describedby="pseudonymHint"></label>
-        <p id="pseudonymHint" class="subtle">Nie wpisuj imienia i nazwiska. Użyj 2–32 liter bez polskich znaków, cyfr, znaku _ lub -.</p>
-        <label class="block">Płeć (dobrowolnie) <select id="onlineGender"><option value="nie podano">Wolę nie podawać</option><option value="K">K</option><option value="M">M</option><option value="inna">Inna</option></select></label>
+        <p id="pseudonymHint" class="subtle">Nie wpisuj imienia i nazwiska. Pseudonim może mieć od 2 do 32 znaków: litery (bez polskich znaków), cyfry oraz _ i -.</p>
+        <label class="block">Płeć <select id="onlineGender"><option value="nie podano">Wolę nie podawać</option><option value="K">K</option><option value="M">M</option><option value="inna">Inna</option></select></label>
+        <label class="block">Wiek <input id="onlineAge" type="number" min="10" max="120" step="1" inputmode="numeric" autocomplete="off" style="width:6em"></label>
+        <label class="block">Krótko o sobie <textarea id="onlineAbout" rows="2" maxlength="300" autocomplete="off" aria-describedby="aboutHint" placeholder="np. Czytam głównie kryminały, łatwo się wciągam i przeżywam to, co dzieje się w książce."></textarea></label>
+        <p id="aboutHint" class="subtle">Napisz w 1–2 zdaniach, jakim jesteś czytelnikiem. Na przykład: czy dużo czytasz i co najchętniej, czy łatwo wciągasz się w historię albo wzruszasz, czy raczej podchodzisz do książek z dystansem.</p>
       </fieldset>
       <fieldset id="onlineFamiliarity"><legend>Znajomość dzieł</legend></fieldset>
       <button id="onlineBegin" class="primary" type="submit" disabled>Rozpocznij</button>
@@ -303,6 +307,37 @@ function shuffledOrder(itemIds, seed) {
   $('exportButton').textContent = 'Pobierz kopię odpowiedzi';
   $('exportFinishButton').textContent = 'Pobierz kopię odpowiedzi';
   $('instructionText').textContent = 'Instrukcja pojawi się po rozpoczęciu.';
+  // Wyświetlanie bez roboczego dopisku o wersji; tekst instrukcji i jego hash pozostają bez zmian.
+  const baseRenderMarkdown = renderMarkdown;
+  renderMarkdown = function (src) { return baseRenderMarkdown(String(src).replace(/^Wersja `[^`\n]*`[^\n]*?\)\.[ \t]*/m, '')); };
+  $('instructionVersion').hidden = true;
+  const PROFILE_KEY = 'proza-va:online/1:profil';
+  function loadProfile() {
+    try {
+      const p = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
+      if (!p || typeof p !== 'object') return;
+      if (typeof p.pseudonym === 'string' && !$('onlinePseudonym').value) $('onlinePseudonym').value = p.pseudonym;
+      if (typeof p.gender === 'string' && [...$('onlineGender').options].some(o => o.value === p.gender)) $('onlineGender').value = p.gender;
+      if (Number.isInteger(p.age) && !$('onlineAge').value) $('onlineAge').value = String(p.age);
+      if (typeof p.about === 'string' && !$('onlineAbout').value) $('onlineAbout').value = p.about;
+    } catch (error) { /* Profil jest tylko wygodą; bez niego pola są puste. */ }
+  }
+  function saveProfile(p) {
+    try { localStorage.setItem(PROFILE_KEY, JSON.stringify(p)); } catch (error) { /* jw. */ }
+  }
+  function readAge() {
+    const raw = $('onlineAge').value.trim();
+    if (!raw) return null;
+    const age = Number(raw);
+    if (!Number.isInteger(age) || age < 10 || age > 120) fail('Wiek: wpisz liczbę lat (10–120) albo zostaw pole puste.');
+    return age;
+  }
+  function readAbout() {
+    const about = $('onlineAbout').value.normalize('NFC').trim();
+    if (about.length > 300) fail('Opis może mieć najwyżej 300 znaków.');
+    return about ? about : null;
+  }
+  loadProfile();
   $('completion').querySelector('strong').textContent = 'Dziękujemy za udział w badaniu!';
   const finishStatus = document.createElement('p'); finishStatus.id = 'onlineFinishStatus';
   $('completion').append(finishStatus);
@@ -510,7 +545,18 @@ function shuffledOrder(itemIds, seed) {
       download(JSON.stringify(snapshot(), null, 2), 'odpowiedzi-kopia-awaryjna.json');
     } else if (recoveryRaw !== null) download(recoveryRaw, 'odpowiedzi-zapis-awaryjny.json');
   }, true);
-  $('onlineStartForm').addEventListener('submit', event => {
+  async function pseudonymTaken(pseudonym) {
+    // Sprawdzenie przed startem; przy braku połączenia nie blokuje rozpoczęcia.
+    if (config.package_id == null) return false;
+    const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const response = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, credentials: 'omit', redirect: 'follow',
+        body: JSON.stringify({type: 'check', token, record: {pseudonym, package_id: config.package_id}}), signal: controller.signal});
+      const result = await response.json();
+      return !!(result && result.ok === true && result.taken === true);
+    } catch (error) { return false; } finally { clearTimeout(timeout); }
+  }
+  $('onlineStartForm').addEventListener('submit', async event => {
     event.preventDefault();
     if (!config || stopped || !ownsLock) return;
     try {
@@ -518,11 +564,21 @@ function shuffledOrder(itemIds, seed) {
       if (envelope.session) { activate(answers); return; }
       const pseudonym = $('onlinePseudonym').value.trim();
       if (!$('onlineConsent').checked) fail('Potwierdź dobrowolną zgodę na udział.');
-      if (!/^[A-Za-z0-9_-]{2,32}$/.test(pseudonym)) fail('Pseudonim musi mieć 2–32 znaki: litery bez polskich znaków, cyfry, _ lub -.');
+      if (!/^[A-Za-z0-9_-]{2,32}$/.test(pseudonym)) fail('Pseudonim może mieć od 2 do 32 znaków: litery (bez polskich znaków), cyfry oraz _ i -.');
+      const age = readAge(), about = readAbout();
+      $('onlineBegin').disabled = true;
+      let taken = false;
+      try { taken = await pseudonymTaken(pseudonym); } finally { $('onlineBegin').disabled = false; }
+      if (envelope.session) return;
+      if (taken) fail('Pseudonim „' + pseudonym + '” był już użyty w tej paczce. Jeśli to Twoja pierwsza paczka, wybierz inny pseudonim. Jeśli wypełniałeś(-aś) już tę paczkę albo uważasz, że to pomyłka, skontaktuj się z osobą, która zaprosiła Cię do badania.');
       const seed = crypto.getRandomValues(new Uint32Array(1))[0];
-      envelope.session = {session_id: crypto.randomUUID(), pseudonym, gender: $('onlineGender').value, round: config.round, ...(config.package_id == null ? {} : {package_id: config.package_id}), presentation: config.presentation, instruction_version: config.instruction.version, instruction_sha256: config.instruction_sha256, items_sha256: config.items_sha256, seed, order: shuffledOrder(config.items.map(x => x.item_id), seed), started_at: new Date().toISOString(), page_version: config.page_version};
+      saveProfile({pseudonym, gender: $('onlineGender').value, age, about});
+      envelope.session = {session_id: crypto.randomUUID(), pseudonym, gender: $('onlineGender').value, age, self_description: about, round: config.round, ...(config.package_id == null ? {} : {package_id: config.package_id}), presentation: config.presentation, instruction_version: config.instruction.version, instruction_sha256: config.instruction_sha256, items_sha256: config.items_sha256, seed, order: shuffledOrder(config.items.map(x => x.item_id), seed), started_at: new Date().toISOString(), page_version: config.page_version};
       envelope.state = null; envelope.completed_at = null; activate(answers);
-    } catch (error) { say(error.message, true); }
+    } catch (error) {
+      say(error.message, true);
+      try { $('message').scrollIntoView({behavior: 'smooth', block: 'center'}); } catch (_) { /* brak przewijania */ }
+    }
   });
   restart.addEventListener('click', () => {
     if (!envelope || !envelope.session || stopped || !ownsLock) return;
