@@ -524,11 +524,46 @@ function shuffledOrder(itemIds, seed) {
       say('Aby wznowić sesję, odpowiedz na brakujące pytania o znajomość dzieł.');
       return;
     }
+    if (needsIntro() && !envelope.intro_ack && restored.ratings.length === 0) { showIntro(candidate, restored); return; }
+    finishActivate(candidate, restored);
+  }
+  function finishActivate(candidate, restored) {
+    intro.hidden = true;
     pkg = candidate; state = restored;
     index = state.index; revisionMode = false; revisionReturnIndex = null; storageKey = activeKey;
     start.hidden = true; restart.hidden = false; render(); persist();
     say('Sesja aktywna. Pierwsze zatwierdzone oceny pozostają niezmienne; poprawki są zapisywane osobno.');
   }
+  // Osobny ekran z instrukcją: pierwsze paczki obu trójek i paczki bez kontekstu (inny wariant instrukcji).
+  // Pokazywany przed pierwszym akapitem, więc czas czytania nie wlicza się do czasu oceny.
+  const INTRO_PACKAGES = ['paczka_dev_01', 'paczka_dev_03'];
+  function needsIntro() {
+    return config.presentation === 'isolated' || INTRO_PACKAGES.includes(config.package_id);
+  }
+  const intro = document.createElement('section');
+  intro.id = 'onlineIntro'; intro.hidden = true;
+  intro.innerHTML = String.raw`<h2>Zanim zaczniesz: instrukcja</h2>
+    <p id="introIsolated" hidden style="margin:.25rem 0 1rem;padding:.55rem .8rem;background:#eef3f9;border-left:4px solid #18334d;border-radius:.25rem">W tej paczce zobaczysz same akapity, bez wcześniejszych fragmentów. Zasady oceniania są takie same, zmienia się tylko to, że nie ma kontekstu. Przeczytaj krótką instrukcję dla tej wersji.</p>
+    <div id="introText" class="instruction"></div>
+    <p class="subtle">W trakcie oceniania instrukcja będzie dostępna w każdej chwili pod przyciskiem „Pokaż instrukcję” (obok tekstu, a na telefonie pod nim).</p>
+    <button id="introDone" class="primary" type="button">Przeczytałem(-am) instrukcję, zaczynam</button>`;
+  start.after(intro);
+  let pendingIntro = null;
+  function showIntro(candidate, restored) {
+    pendingIntro = {candidate, restored};
+    $('introIsolated').hidden = config.presentation !== 'isolated';
+    $('introText').innerHTML = renderMarkdown(config.instruction.text);
+    start.hidden = true; restart.hidden = false; $('workspace').hidden = true; intro.hidden = false;
+    syncStatus(); void flush();
+    say('Przeczytaj instrukcję i kliknij przycisk pod nią.');
+    try { window.scrollTo(0, 0); } catch (error) { /* brak przewijania */ }
+  }
+  $('introDone').addEventListener('click', () => {
+    if (!pendingIntro || stopped || !ownsLock) return;
+    envelope.intro_ack = true; save();
+    const {candidate, restored} = pendingIntro; pendingIntro = null;
+    finishActivate(candidate, restored);
+  });
   $('ratingForm').addEventListener('submit', event => {
     if (stopped || !ownsLock || !verifyOwnership()) {
       event.preventDefault(); event.stopImmediatePropagation();
@@ -587,8 +622,8 @@ function shuffledOrder(itemIds, seed) {
     try {
       localStorage.setItem(activeKey + ':archive:' + envelope.session.session_id, JSON.stringify(envelope));
     } catch (error) { storageWarning('Nie udało się zachować poprzedniej sesji. Pobierz kopię przed rozpoczęciem nowej.'); return; }
-    envelope.session = null; envelope.state = null; envelope.completed_at = null;
-    pkg = null; state = null; revisionMode = false;
+    envelope.session = null; envelope.state = null; envelope.completed_at = null; envelope.intro_ack = false;
+    pkg = null; state = null; revisionMode = false; pendingIntro = null; intro.hidden = true;
     $('workspace').hidden = true; instructionSidebar.hidden = true; start.hidden = false; restart.hidden = true; $('exportButton').disabled = true;
     $('onlineConsent').checked = false; showFamiliarity(null);
     save(); syncStatus(); say('Nowa sesja rozpocznie się po ponownym wyrażeniu zgody.');
